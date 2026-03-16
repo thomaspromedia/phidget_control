@@ -1,0 +1,4 @@
+2026-03-09 14:01:02,151 - INFO - 
+2026-03-09 14:01:02,152 - INFO - PhidgetException 3 (Timed Out): No Phidgets were detected at all. Make sure your device is attached.
+2026-03-10 16:01:26,900 - INFO - 
+2026-03-10 16:01:26,900 - INFO - PhidgetException 3 (Timed Out): No matching devices were found to open. Make sure your device is attached, and that your addressing parameters are specified correctly. If your Phidget has a plug or terminal block for external power, ensure it is plugged in and powered.

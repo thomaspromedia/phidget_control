@@ -1,0 +1,1911 @@
+2026-03-09 14:01:40,291 - INFO - 
+2026-03-09 14:01:40,292 - INFO - PhidgetException 3 (Timed Out): No Phidgets were detected at all. Make sure your device is attached.
+2026-03-13 08:32:24,665 - INFO - Message sent
+2026-03-13 08:32:25,842 - INFO - Message sent
+2026-03-13 09:15:50,395 - INFO - Message sent
+2026-03-13 09:15:50,426 - INFO - Message sent
+2026-03-13 09:16:00,214 - INFO - Message sent
+2026-03-13 09:16:02,878 - INFO - Message sent
+2026-03-13 09:16:03,466 - INFO - Message sent
+2026-03-13 09:24:12,084 - INFO - Message sent Umfr2
+2026-03-13 09:24:12,104 - INFO - Message sent Umfr2
+2026-03-13 09:24:12,105 - INFO - Message sent Umfr2
+2026-03-13 09:24:12,116 - INFO - Message sent Umfr2
+2026-03-13 09:24:12,191 - INFO - Message sent Umfr2
+2026-03-13 09:24:13,452 - INFO - Message sent Umfr2
+2026-03-13 10:00:30,093 - INFO - Starting umfrage1
+2026-03-13 10:00:30,093 - INFO - Starting umfrage2
+2026-03-13 10:00:30,093 - INFO - Starting umfrage1
+2026-03-13 10:00:30,093 - INFO - Starting umfrage1
+2026-03-13 10:00:30,094 - INFO - Starting umfrage2
+2026-03-13 10:00:30,094 - INFO - Starting umfrage2
+2026-03-13 10:00:30,095 - INFO - Starting umfrage3
+2026-03-13 10:00:30,095 - INFO - All workers started
+2026-03-13 10:00:30,096 - INFO - Starting umfrage3
+2026-03-13 10:00:30,096 - INFO - Starting umfrage3
+2026-03-13 10:00:30,234 - INFO - Channel 0 attached
+2026-03-13 10:00:30,234 - INFO - Channel 0 attached
+2026-03-13 10:00:30,255 - INFO - Channel 0 attached
+2026-03-13 10:00:30,255 - INFO - Channel 0 attached
+2026-03-13 10:00:30,279 - INFO - Channel 0 attached
+2026-03-13 10:00:30,279 - INFO - Channel 0 attached
+2026-03-13 10:00:30,300 - INFO - Channel 1 attached
+2026-03-13 10:00:30,300 - INFO - Channel 1 attached
+2026-03-13 10:00:30,315 - INFO - Channel 1 attached
+2026-03-13 10:00:30,315 - INFO - Channel 1 attached
+2026-03-13 10:00:30,337 - INFO - Channel 1 attached
+2026-03-13 10:00:30,337 - INFO - Channel 1 attached
+2026-03-13 10:00:30,358 - INFO - Channel 2 attached
+2026-03-13 10:00:30,358 - INFO - Channel 2 attached
+2026-03-13 10:00:30,372 - INFO - Channel 2 attached
+2026-03-13 10:00:30,372 - INFO - Channel 2 attached
+2026-03-13 10:00:30,394 - INFO - Channel 2 attached
+2026-03-13 10:00:30,394 - INFO - Channel 2 attached
+2026-03-13 10:00:30,414 - INFO - Channel 3 attached
+2026-03-13 10:00:30,414 - INFO - Channel 3 attached
+2026-03-13 10:00:30,429 - INFO - Channel 3 attached
+2026-03-13 10:00:30,429 - INFO - Channel 3 attached
+2026-03-13 10:00:30,451 - INFO - Channel 3 attached
+2026-03-13 10:00:30,451 - INFO - Channel 3 attached
+2026-03-13 10:00:30,472 - INFO - Channel 4 attached
+2026-03-13 10:00:30,472 - INFO - Channel 4 attached
+2026-03-13 10:00:30,495 - INFO - Channel 4 attached
+2026-03-13 10:00:30,495 - INFO - Channel 4 attached
+2026-03-13 10:00:30,516 - INFO - Channel 4 attached
+2026-03-13 10:00:30,516 - INFO - Channel 4 attached
+2026-03-13 10:00:30,536 - INFO - Channel 5 attached
+2026-03-13 10:00:30,536 - INFO - Channel 5 attached
+2026-03-13 10:00:30,554 - INFO - Channel 5 attached
+2026-03-13 10:00:30,554 - INFO - Channel 5 attached
+2026-03-13 10:00:30,578 - INFO - Channel 5 attached
+2026-03-13 10:00:30,578 - INFO - Channel 5 attached
+2026-03-13 10:00:30,594 - INFO - Channel 6 attached
+2026-03-13 10:00:30,594 - INFO - Channel 6 attached
+2026-03-13 10:00:30,616 - INFO - Channel 6 attached
+2026-03-13 10:00:30,616 - INFO - Channel 6 attached
+2026-03-13 10:00:30,638 - INFO - Channel 6 attached
+2026-03-13 10:00:30,638 - INFO - Channel 6 attached
+2026-03-13 10:00:30,658 - INFO - Channel 7 attached
+2026-03-13 10:00:30,658 - INFO - Channel 7 attached
+2026-03-13 10:00:30,659 - INFO - All channels opened, waiting for input
+2026-03-13 10:00:30,659 - INFO - All channels opened, waiting for input
+2026-03-13 10:00:30,680 - INFO - Channel 7 attached
+2026-03-13 10:00:30,680 - INFO - Channel 7 attached
+2026-03-13 10:00:30,682 - INFO - All channels opened, waiting for input
+2026-03-13 10:00:30,682 - INFO - All channels opened, waiting for input
+2026-03-13 10:00:30,702 - INFO - Channel 7 attached
+2026-03-13 10:00:30,702 - INFO - Channel 7 attached
+2026-03-13 10:00:30,703 - INFO - All channels opened, waiting for input
+2026-03-13 10:00:30,703 - INFO - All channels opened, waiting for input
+2026-03-13 10:02:45,630 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,630 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,637 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,637 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,766 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,766 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,776 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,776 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,777 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,777 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,780 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,780 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,804 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,804 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,900 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:45,900 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:48,960 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:48,960 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:49,032 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:49,032 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:49,190 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:49,190 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:49,246 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:02:49,246 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:03:02,289 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:03:02,289 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:03:02,735 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:03:02,735 - ERROR - Failed to send command: name 'sock' is not defined
+2026-03-13 10:04:37,146 - INFO - Shutdown signal received
+2026-03-13 10:10:31,177 - INFO - Starting umfrage1
+2026-03-13 10:10:31,178 - INFO - Starting umfrage2
+2026-03-13 10:10:31,179 - INFO - Starting umfrage2
+2026-03-13 10:10:31,179 - INFO - Starting umfrage2
+2026-03-13 10:10:31,180 - INFO - Starting umfrage3
+2026-03-13 10:10:31,178 - INFO - Starting umfrage1
+2026-03-13 10:10:31,178 - INFO - Starting umfrage1
+2026-03-13 10:10:31,181 - INFO - Starting umfrage3
+2026-03-13 10:10:31,181 - INFO - All workers started
+2026-03-13 10:10:31,181 - INFO - Starting umfrage3
+2026-03-13 10:10:31,263 - INFO - Channel 0 attached
+2026-03-13 10:10:31,263 - INFO - Channel 0 attached
+2026-03-13 10:10:31,286 - INFO - Channel 0 attached
+2026-03-13 10:10:31,286 - INFO - Channel 0 attached
+2026-03-13 10:10:31,363 - INFO - Channel 0 attached
+2026-03-13 10:10:31,363 - INFO - Channel 0 attached
+2026-03-13 10:10:31,389 - INFO - Channel 1 attached
+2026-03-13 10:10:31,389 - INFO - Channel 1 attached
+2026-03-13 10:10:31,407 - INFO - Channel 1 attached
+2026-03-13 10:10:31,407 - INFO - Channel 1 attached
+2026-03-13 10:10:31,429 - INFO - Channel 1 attached
+2026-03-13 10:10:31,429 - INFO - Channel 1 attached
+2026-03-13 10:10:31,452 - INFO - Channel 2 attached
+2026-03-13 10:10:31,452 - INFO - Channel 2 attached
+2026-03-13 10:10:31,471 - INFO - Channel 2 attached
+2026-03-13 10:10:31,471 - INFO - Channel 2 attached
+2026-03-13 10:10:31,492 - INFO - Channel 3 attached
+2026-03-13 10:10:31,492 - INFO - Channel 3 attached
+2026-03-13 10:10:31,511 - INFO - Channel 2 attached
+2026-03-13 10:10:31,511 - INFO - Channel 2 attached
+2026-03-13 10:10:31,529 - INFO - Channel 3 attached
+2026-03-13 10:10:31,529 - INFO - Channel 3 attached
+2026-03-13 10:10:31,549 - INFO - Channel 4 attached
+2026-03-13 10:10:31,549 - INFO - Channel 4 attached
+2026-03-13 10:10:31,567 - INFO - Channel 3 attached
+2026-03-13 10:10:31,567 - INFO - Channel 3 attached
+2026-03-13 10:10:31,590 - INFO - Channel 5 attached
+2026-03-13 10:10:31,590 - INFO - Channel 5 attached
+2026-03-13 10:10:31,610 - INFO - Channel 4 attached
+2026-03-13 10:10:31,610 - INFO - Channel 4 attached
+2026-03-13 10:10:31,635 - INFO - Channel 4 attached
+2026-03-13 10:10:31,635 - INFO - Channel 4 attached
+2026-03-13 10:10:31,655 - INFO - Channel 6 attached
+2026-03-13 10:10:31,655 - INFO - Channel 6 attached
+2026-03-13 10:10:31,676 - INFO - Channel 5 attached
+2026-03-13 10:10:31,676 - INFO - Channel 5 attached
+2026-03-13 10:10:31,695 - INFO - Channel 7 attached
+2026-03-13 10:10:31,695 - INFO - Channel 7 attached
+2026-03-13 10:10:31,697 - INFO - All channels opened, waiting for input
+2026-03-13 10:10:31,697 - INFO - All channels opened, waiting for input
+2026-03-13 10:10:31,713 - INFO - Channel 5 attached
+2026-03-13 10:10:31,713 - INFO - Channel 5 attached
+2026-03-13 10:10:31,732 - INFO - Channel 6 attached
+2026-03-13 10:10:31,732 - INFO - Channel 6 attached
+2026-03-13 10:10:31,755 - INFO - Channel 6 attached
+2026-03-13 10:10:31,755 - INFO - Channel 6 attached
+2026-03-13 10:10:31,772 - INFO - Channel 7 attached
+2026-03-13 10:10:31,772 - INFO - Channel 7 attached
+2026-03-13 10:10:31,774 - INFO - All channels opened, waiting for input
+2026-03-13 10:10:31,774 - INFO - All channels opened, waiting for input
+2026-03-13 10:10:31,795 - INFO - Channel 7 attached
+2026-03-13 10:10:31,795 - INFO - Channel 7 attached
+2026-03-13 10:10:31,796 - INFO - All channels opened, waiting for input
+2026-03-13 10:10:31,796 - INFO - All channels opened, waiting for input
+2026-03-13 10:11:26,475 - INFO - Message sent
+2026-03-13 10:11:26,475 - INFO - Message sent
+2026-03-13 10:11:26,588 - INFO - Message sent
+2026-03-13 10:11:26,588 - INFO - Message sent
+2026-03-13 10:12:15,454 - INFO - Message sent
+2026-03-13 10:12:15,454 - INFO - Message sent
+2026-03-13 10:13:58,524 - INFO - Shutdown signal received
+2026-03-13 10:14:02,715 - INFO - Starting umfrage1
+2026-03-13 10:14:02,716 - INFO - Starting umfrage2
+2026-03-13 10:14:02,716 - INFO - Starting umfrage3
+2026-03-13 10:14:02,716 - INFO - Starting umfrage1
+2026-03-13 10:14:02,716 - INFO - Starting umfrage1
+2026-03-13 10:14:02,716 - INFO - Starting umfrage2
+2026-03-13 10:14:02,716 - INFO - All workers started
+2026-03-13 10:14:02,716 - INFO - Starting umfrage2
+2026-03-13 10:14:02,717 - INFO - Starting umfrage3
+2026-03-13 10:14:02,717 - INFO - Starting umfrage3
+2026-03-13 10:14:02,765 - INFO - Channel 0 attached
+2026-03-13 10:14:02,765 - INFO - Channel 0 attached
+2026-03-13 10:14:02,787 - INFO - Channel 0 attached
+2026-03-13 10:14:02,787 - INFO - Channel 0 attached
+2026-03-13 10:14:02,904 - INFO - Channel 0 attached
+2026-03-13 10:14:02,904 - INFO - Channel 0 attached
+2026-03-13 10:14:02,928 - INFO - Channel 1 attached
+2026-03-13 10:14:02,928 - INFO - Channel 1 attached
+2026-03-13 10:14:02,949 - INFO - Channel 1 attached
+2026-03-13 10:14:02,949 - INFO - Channel 1 attached
+2026-03-13 10:14:02,967 - INFO - Channel 2 attached
+2026-03-13 10:14:02,967 - INFO - Channel 2 attached
+2026-03-13 10:14:02,979 - INFO - Channel 1 attached
+2026-03-13 10:14:02,979 - INFO - Channel 1 attached
+2026-03-13 10:14:02,996 - INFO - Channel 2 attached
+2026-03-13 10:14:02,996 - INFO - Channel 2 attached
+2026-03-13 10:14:03,017 - INFO - Channel 3 attached
+2026-03-13 10:14:03,017 - INFO - Channel 3 attached
+2026-03-13 10:14:03,044 - INFO - Channel 3 attached
+2026-03-13 10:14:03,044 - INFO - Channel 3 attached
+2026-03-13 10:14:03,062 - INFO - Channel 2 attached
+2026-03-13 10:14:03,062 - INFO - Channel 2 attached
+2026-03-13 10:14:03,081 - INFO - Channel 4 attached
+2026-03-13 10:14:03,081 - INFO - Channel 4 attached
+2026-03-13 10:14:03,094 - INFO - Channel 4 attached
+2026-03-13 10:14:03,094 - INFO - Channel 4 attached
+2026-03-13 10:14:03,115 - INFO - Channel 5 attached
+2026-03-13 10:14:03,115 - INFO - Channel 5 attached
+2026-03-13 10:14:03,134 - INFO - Channel 3 attached
+2026-03-13 10:14:03,134 - INFO - Channel 3 attached
+2026-03-13 10:14:03,157 - INFO - Channel 6 attached
+2026-03-13 10:14:03,157 - INFO - Channel 6 attached
+2026-03-13 10:14:03,168 - INFO - Channel 5 attached
+2026-03-13 10:14:03,168 - INFO - Channel 5 attached
+2026-03-13 10:14:03,184 - INFO - Channel 4 attached
+2026-03-13 10:14:03,184 - INFO - Channel 4 attached
+2026-03-13 10:14:03,204 - INFO - Channel 7 attached
+2026-03-13 10:14:03,204 - INFO - Channel 7 attached
+2026-03-13 10:14:03,207 - INFO - All channels opened, waiting for input
+2026-03-13 10:14:03,207 - INFO - All channels opened, waiting for input
+2026-03-13 10:14:03,224 - INFO - Channel 6 attached
+2026-03-13 10:14:03,224 - INFO - Channel 6 attached
+2026-03-13 10:14:03,242 - INFO - Channel 5 attached
+2026-03-13 10:14:03,242 - INFO - Channel 5 attached
+2026-03-13 10:14:03,258 - INFO - Channel 7 attached
+2026-03-13 10:14:03,258 - INFO - Channel 7 attached
+2026-03-13 10:14:03,260 - INFO - All channels opened, waiting for input
+2026-03-13 10:14:03,260 - INFO - All channels opened, waiting for input
+2026-03-13 10:14:03,274 - INFO - Channel 6 attached
+2026-03-13 10:14:03,274 - INFO - Channel 6 attached
+2026-03-13 10:14:03,290 - INFO - Channel 7 attached
+2026-03-13 10:14:03,290 - INFO - Channel 7 attached
+2026-03-13 10:14:03,292 - INFO - All channels opened, waiting for input
+2026-03-13 10:14:03,292 - INFO - All channels opened, waiting for input
+2026-03-13 10:14:48,173 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:48,173 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:48,244 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:48,244 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:48,245 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:48,245 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:48,255 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:48,255 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,292 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,292 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,320 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,320 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,335 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,335 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,340 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,340 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,346 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,346 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,352 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,352 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,371 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,371 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,376 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,376 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,386 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,386 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,394 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,394 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,398 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,398 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,432 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:52,432 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:54,047 - INFO - Message sent Umfr 2.3
+2026-03-13 10:14:54,047 - INFO - Message sent Umfr 2.3
+2026-03-13 10:15:11,679 - INFO - Shutdown signal received
+2026-03-13 14:27:56,149 - INFO - Starting umfrage1
+2026-03-13 14:27:56,149 - INFO - Starting umfrage2
+2026-03-13 14:27:56,150 - INFO - Starting umfrage3
+2026-03-13 14:27:56,150 - INFO - All workers started
+2026-03-13 14:27:56,150 - INFO - Starting umfrage1
+2026-03-13 14:27:56,150 - INFO - Starting umfrage2
+2026-03-13 14:27:56,150 - INFO - Starting umfrage2
+2026-03-13 14:27:56,150 - INFO - Starting umfrage3
+2026-03-13 14:27:56,150 - INFO - Starting umfrage3
+2026-03-13 14:27:56,218 - INFO - Channel 0 attached
+2026-03-13 14:27:56,218 - INFO - Channel 0 attached
+2026-03-13 14:27:56,300 - INFO - Channel 0 attached
+2026-03-13 14:27:56,300 - INFO - Channel 0 attached
+2026-03-13 14:27:56,321 - INFO - Channel 0 attached
+2026-03-13 14:27:56,321 - INFO - Channel 0 attached
+2026-03-13 14:27:56,339 - INFO - Channel 1 attached
+2026-03-13 14:27:56,339 - INFO - Channel 1 attached
+2026-03-13 14:27:56,361 - INFO - Channel 1 attached
+2026-03-13 14:27:56,361 - INFO - Channel 1 attached
+2026-03-13 14:27:56,379 - INFO - Channel 1 attached
+2026-03-13 14:27:56,379 - INFO - Channel 1 attached
+2026-03-13 14:27:56,398 - INFO - Channel 2 attached
+2026-03-13 14:27:56,398 - INFO - Channel 2 attached
+2026-03-13 14:27:56,415 - INFO - Channel 2 attached
+2026-03-13 14:27:56,415 - INFO - Channel 2 attached
+2026-03-13 14:27:56,438 - INFO - Channel 2 attached
+2026-03-13 14:27:56,438 - INFO - Channel 2 attached
+2026-03-13 14:27:56,454 - INFO - Channel 3 attached
+2026-03-13 14:27:56,454 - INFO - Channel 3 attached
+2026-03-13 14:27:56,472 - INFO - Channel 3 attached
+2026-03-13 14:27:56,472 - INFO - Channel 3 attached
+2026-03-13 14:27:56,488 - INFO - Channel 4 attached
+2026-03-13 14:27:56,488 - INFO - Channel 4 attached
+2026-03-13 14:27:56,502 - INFO - Channel 3 attached
+2026-03-13 14:27:56,502 - INFO - Channel 3 attached
+2026-03-13 14:27:56,522 - INFO - Channel 4 attached
+2026-03-13 14:27:56,522 - INFO - Channel 4 attached
+2026-03-13 14:27:56,536 - INFO - Channel 5 attached
+2026-03-13 14:27:56,536 - INFO - Channel 5 attached
+2026-03-13 14:27:56,552 - INFO - Channel 4 attached
+2026-03-13 14:27:56,552 - INFO - Channel 4 attached
+2026-03-13 14:27:56,570 - INFO - Channel 5 attached
+2026-03-13 14:27:56,570 - INFO - Channel 5 attached
+2026-03-13 14:27:56,586 - INFO - Channel 6 attached
+2026-03-13 14:27:56,586 - INFO - Channel 6 attached
+2026-03-13 14:27:56,599 - INFO - Channel 5 attached
+2026-03-13 14:27:56,599 - INFO - Channel 5 attached
+2026-03-13 14:27:56,620 - INFO - Channel 6 attached
+2026-03-13 14:27:56,620 - INFO - Channel 6 attached
+2026-03-13 14:27:56,634 - INFO - Channel 7 attached
+2026-03-13 14:27:56,634 - INFO - Channel 7 attached
+2026-03-13 14:27:56,636 - INFO - All channels opened, waiting for input
+2026-03-13 14:27:56,636 - INFO - All channels opened, waiting for input
+2026-03-13 14:27:56,650 - INFO - Channel 6 attached
+2026-03-13 14:27:56,650 - INFO - Channel 6 attached
+2026-03-13 14:27:56,668 - INFO - Channel 7 attached
+2026-03-13 14:27:56,668 - INFO - Channel 7 attached
+2026-03-13 14:27:56,669 - INFO - All channels opened, waiting for input
+2026-03-13 14:27:56,669 - INFO - All channels opened, waiting for input
+2026-03-13 14:27:56,682 - INFO - Channel 7 attached
+2026-03-13 14:27:56,682 - INFO - Channel 7 attached
+2026-03-13 14:27:56,682 - INFO - All channels opened, waiting for input
+2026-03-13 14:27:56,682 - INFO - All channels opened, waiting for input
+2026-03-13 14:28:59,944 - INFO - Message sent Umfr 2.1
+2026-03-13 14:28:59,944 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:00,032 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:00,032 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:00,050 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:00,050 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:00,052 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:00,052 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:00,056 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:00,056 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:00,102 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:00,102 - INFO - Message sent Umfr 2.1
+2026-03-13 14:29:11,279 - INFO - Message sent Umfr 2.2
+2026-03-13 14:29:11,279 - INFO - Message sent Umfr 2.2
+2026-03-13 14:29:12,683 - INFO - Message sent Umfr 2.2
+2026-03-13 14:29:12,683 - INFO - Message sent Umfr 2.2
+2026-03-13 14:29:17,913 - INFO - Message sent Umfr 2.2
+2026-03-13 14:29:17,913 - INFO - Message sent Umfr 2.2
+2026-03-13 14:29:28,948 - INFO - Message sent Umfr 2.3
+2026-03-13 14:29:28,948 - INFO - Message sent Umfr 2.3
+2026-03-13 14:29:28,958 - INFO - Message sent Umfr 2.3
+2026-03-13 14:29:28,958 - INFO - Message sent Umfr 2.3
+2026-03-13 14:53:46,530 - WARNING - Channel 0 detached
+2026-03-13 14:53:46,530 - WARNING - Channel 0 detached
+2026-03-13 14:53:46,531 - WARNING - Channel 1 detached
+2026-03-13 14:53:46,531 - WARNING - Channel 1 detached
+2026-03-13 14:53:46,532 - WARNING - Channel 2 detached
+2026-03-13 14:53:46,532 - WARNING - Channel 2 detached
+2026-03-13 14:53:46,542 - WARNING - Channel 3 detached
+2026-03-13 14:53:46,542 - WARNING - Channel 3 detached
+2026-03-13 14:53:46,548 - WARNING - Channel 4 detached
+2026-03-13 14:53:46,548 - WARNING - Channel 4 detached
+2026-03-13 14:53:46,551 - WARNING - Channel 7 detached
+2026-03-13 14:53:46,551 - WARNING - Channel 7 detached
+2026-03-13 14:53:46,550 - WARNING - Channel 6 detached
+2026-03-13 14:53:46,550 - WARNING - Channel 6 detached
+2026-03-13 14:53:46,559 - WARNING - Channel 0 detached
+2026-03-13 14:53:46,559 - WARNING - Channel 0 detached
+2026-03-13 14:53:46,549 - WARNING - Channel 5 detached
+2026-03-13 14:53:46,549 - WARNING - Channel 5 detached
+2026-03-13 14:53:46,563 - WARNING - Channel 2 detached
+2026-03-13 14:53:46,563 - WARNING - Channel 2 detached
+2026-03-13 14:53:46,569 - WARNING - Channel 5 detached
+2026-03-13 14:53:46,569 - WARNING - Channel 5 detached
+2026-03-13 14:53:46,562 - WARNING - Channel 1 detached
+2026-03-13 14:53:46,562 - WARNING - Channel 1 detached
+2026-03-13 14:53:46,568 - WARNING - Channel 4 detached
+2026-03-13 14:53:46,568 - WARNING - Channel 4 detached
+2026-03-13 14:53:46,564 - WARNING - Channel 3 detached
+2026-03-13 14:53:46,564 - WARNING - Channel 3 detached
+2026-03-13 14:53:46,575 - WARNING - Channel 6 detached
+2026-03-13 14:53:46,575 - WARNING - Channel 6 detached
+2026-03-13 14:53:46,605 - WARNING - Channel 0 detached
+2026-03-13 14:53:46,577 - WARNING - Channel 7 detached
+2026-03-13 14:53:46,577 - WARNING - Channel 7 detached
+2026-03-13 14:53:46,605 - WARNING - Channel 0 detached
+2026-03-13 14:53:46,595 - WARNING - Channel 1 detached
+2026-03-13 14:53:46,595 - WARNING - Channel 1 detached
+2026-03-13 14:53:46,606 - WARNING - Channel 2 detached
+2026-03-13 14:53:46,606 - WARNING - Channel 2 detached
+2026-03-13 14:53:46,621 - WARNING - Channel 6 detached
+2026-03-13 14:53:46,621 - WARNING - Channel 6 detached
+2026-03-13 14:53:46,613 - WARNING - Channel 4 detached
+2026-03-13 14:53:46,613 - WARNING - Channel 4 detached
+2026-03-13 14:53:46,618 - WARNING - Channel 5 detached
+2026-03-13 14:53:46,618 - WARNING - Channel 5 detached
+2026-03-13 14:53:46,607 - WARNING - Channel 3 detached
+2026-03-13 14:53:46,607 - WARNING - Channel 3 detached
+2026-03-13 14:53:46,623 - WARNING - Channel 7 detached
+2026-03-13 14:53:46,623 - WARNING - Channel 7 detached
+2026-03-13 15:47:00,061 - INFO - Channel 0 attached
+2026-03-13 15:47:00,061 - INFO - Channel 0 attached
+2026-03-13 15:47:00,078 - INFO - Channel 1 attached
+2026-03-13 15:47:00,078 - INFO - Channel 1 attached
+2026-03-13 15:47:00,094 - INFO - Channel 2 attached
+2026-03-13 15:47:00,094 - INFO - Channel 2 attached
+2026-03-13 15:47:00,113 - INFO - Channel 3 attached
+2026-03-13 15:47:00,113 - INFO - Channel 3 attached
+2026-03-13 15:47:00,128 - INFO - Channel 4 attached
+2026-03-13 15:47:00,128 - INFO - Channel 4 attached
+2026-03-13 15:47:00,146 - INFO - Channel 5 attached
+2026-03-13 15:47:00,146 - INFO - Channel 5 attached
+2026-03-13 15:47:00,162 - INFO - Channel 6 attached
+2026-03-13 15:47:00,162 - INFO - Channel 6 attached
+2026-03-13 15:47:00,188 - INFO - Channel 7 attached
+2026-03-13 15:47:00,188 - INFO - Channel 7 attached
+2026-03-13 15:47:00,248 - INFO - Channel 0 attached
+2026-03-13 15:47:00,248 - INFO - Channel 0 attached
+2026-03-13 15:47:00,266 - INFO - Channel 1 attached
+2026-03-13 15:47:00,266 - INFO - Channel 1 attached
+2026-03-13 15:47:00,284 - INFO - Channel 2 attached
+2026-03-13 15:47:00,284 - INFO - Channel 2 attached
+2026-03-13 15:47:00,299 - INFO - Channel 3 attached
+2026-03-13 15:47:00,299 - INFO - Channel 3 attached
+2026-03-13 15:47:00,317 - INFO - Channel 4 attached
+2026-03-13 15:47:00,317 - INFO - Channel 4 attached
+2026-03-13 15:47:00,334 - INFO - Channel 5 attached
+2026-03-13 15:47:00,334 - INFO - Channel 5 attached
+2026-03-13 15:47:00,352 - INFO - Channel 6 attached
+2026-03-13 15:47:00,352 - INFO - Channel 6 attached
+2026-03-13 15:47:00,368 - INFO - Channel 7 attached
+2026-03-13 15:47:00,368 - INFO - Channel 7 attached
+2026-03-13 15:47:00,728 - INFO - Channel 0 attached
+2026-03-13 15:47:00,728 - INFO - Channel 0 attached
+2026-03-13 15:47:00,746 - INFO - Channel 1 attached
+2026-03-13 15:47:00,746 - INFO - Channel 1 attached
+2026-03-13 15:47:00,762 - INFO - Channel 2 attached
+2026-03-13 15:47:00,762 - INFO - Channel 2 attached
+2026-03-13 15:47:00,781 - INFO - Channel 3 attached
+2026-03-13 15:47:00,781 - INFO - Channel 3 attached
+2026-03-13 15:47:00,796 - INFO - Channel 4 attached
+2026-03-13 15:47:00,796 - INFO - Channel 4 attached
+2026-03-13 15:47:00,814 - INFO - Channel 5 attached
+2026-03-13 15:47:00,814 - INFO - Channel 5 attached
+2026-03-13 15:47:00,830 - INFO - Channel 6 attached
+2026-03-13 15:47:00,830 - INFO - Channel 6 attached
+2026-03-13 15:47:00,849 - INFO - Channel 7 attached
+2026-03-13 15:47:00,849 - INFO - Channel 7 attached
+2026-03-13 16:05:16,234 - INFO - Shutdown signal received
+2026-03-16 13:54:50,490 - INFO - Starting umfrage1
+2026-03-16 13:54:50,490 - INFO - Starting umfrage2
+2026-03-16 13:54:50,491 - INFO - Starting umfrage3
+2026-03-16 13:54:50,491 - INFO - All workers started
+2026-03-16 13:54:50,491 - INFO - Starting umfrage2
+2026-03-16 13:54:50,490 - INFO - Starting umfrage1
+2026-03-16 13:54:50,490 - INFO - Starting umfrage1
+2026-03-16 13:54:50,491 - INFO - Starting umfrage3
+2026-03-16 13:54:50,491 - INFO - Starting umfrage2
+2026-03-16 13:54:50,491 - INFO - Starting umfrage3
+2026-03-16 13:54:55,524 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:54:55,525 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:54:55,525 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:54:55,524 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:54:55,524 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:54:55,524 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:54:55,535 - INFO - Cleanup completed
+2026-03-16 13:54:55,535 - INFO - Cleanup completed
+2026-03-16 13:54:55,535 - INFO - Cleanup completed
+2026-03-16 13:54:55,535 - INFO - Cleanup completed
+2026-03-16 13:54:55,535 - INFO - Cleanup completed
+2026-03-16 13:54:55,536 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:54:55,535 - INFO - Cleanup completed
+2026-03-16 13:54:55,537 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:54:55,537 - INFO - Restarting umfrage1 in 5s (attempt 1/10)
+2026-03-16 13:54:55,537 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:54:55,537 - INFO - Restarting umfrage2 in 5s (attempt 1/10)
+2026-03-16 13:54:55,537 - INFO - Restarting umfrage3 in 5s (attempt 1/10)
+2026-03-16 13:55:00,537 - INFO - Starting umfrage2
+2026-03-16 13:55:00,537 - INFO - Starting umfrage1
+2026-03-16 13:55:00,537 - INFO - Starting umfrage3
+2026-03-16 13:55:00,537 - INFO - Starting umfrage2
+2026-03-16 13:55:00,537 - INFO - Starting umfrage1
+2026-03-16 13:55:00,537 - INFO - Starting umfrage2
+2026-03-16 13:55:00,537 - INFO - Starting umfrage1
+2026-03-16 13:55:00,537 - INFO - Starting umfrage3
+2026-03-16 13:55:00,537 - INFO - Starting umfrage3
+2026-03-16 13:55:00,540 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:00,540 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:00,540 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:00,540 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:00,540 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:00,540 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:00,543 - INFO - Cleanup completed
+2026-03-16 13:55:00,543 - INFO - Cleanup completed
+2026-03-16 13:55:00,543 - INFO - Cleanup completed
+2026-03-16 13:55:00,543 - INFO - Cleanup completed
+2026-03-16 13:55:00,543 - INFO - Cleanup completed
+2026-03-16 13:55:00,543 - INFO - Cleanup completed
+2026-03-16 13:55:00,544 - ERROR - umfrage3 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:00,544 - ERROR - umfrage2 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:00,544 - ERROR - umfrage1 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:00,544 - INFO - Restarting umfrage3 in 5s (attempt 2/10)
+2026-03-16 13:55:00,544 - INFO - Restarting umfrage2 in 5s (attempt 2/10)
+2026-03-16 13:55:00,544 - INFO - Restarting umfrage1 in 5s (attempt 2/10)
+2026-03-16 13:55:05,545 - INFO - Starting umfrage2
+2026-03-16 13:55:05,545 - INFO - Starting umfrage3
+2026-03-16 13:55:05,545 - INFO - Starting umfrage1
+2026-03-16 13:55:05,545 - INFO - Starting umfrage2
+2026-03-16 13:55:05,545 - INFO - Starting umfrage3
+2026-03-16 13:55:05,545 - INFO - Starting umfrage3
+2026-03-16 13:55:05,545 - INFO - Starting umfrage2
+2026-03-16 13:55:05,545 - INFO - Starting umfrage1
+2026-03-16 13:55:05,545 - INFO - Starting umfrage1
+2026-03-16 13:55:05,546 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:05,546 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:05,546 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:05,546 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:05,547 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:05,547 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:05,547 - INFO - Cleanup completed
+2026-03-16 13:55:05,547 - INFO - Cleanup completed
+2026-03-16 13:55:05,548 - ERROR - umfrage3 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:05,549 - INFO - Restarting umfrage3 in 5s (attempt 3/10)
+2026-03-16 13:55:05,548 - INFO - Cleanup completed
+2026-03-16 13:55:05,548 - INFO - Cleanup completed
+2026-03-16 13:55:05,548 - INFO - Cleanup completed
+2026-03-16 13:55:05,548 - INFO - Cleanup completed
+2026-03-16 13:55:05,549 - ERROR - umfrage1 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:05,550 - ERROR - umfrage2 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:05,550 - INFO - Restarting umfrage1 in 5s (attempt 3/10)
+2026-03-16 13:55:05,550 - INFO - Restarting umfrage2 in 5s (attempt 3/10)
+2026-03-16 13:55:10,550 - INFO - Starting umfrage3
+2026-03-16 13:55:10,551 - INFO - Starting umfrage1
+2026-03-16 13:55:10,551 - INFO - Starting umfrage2
+2026-03-16 13:55:10,551 - INFO - Starting umfrage1
+2026-03-16 13:55:10,551 - INFO - Starting umfrage1
+2026-03-16 13:55:10,551 - INFO - Starting umfrage3
+2026-03-16 13:55:10,551 - INFO - Starting umfrage2
+2026-03-16 13:55:10,551 - INFO - Starting umfrage2
+2026-03-16 13:55:10,551 - INFO - Starting umfrage3
+2026-03-16 13:55:10,551 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:10,551 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:10,551 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:10,551 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:10,551 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:10,551 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:10,553 - INFO - Cleanup completed
+2026-03-16 13:55:10,553 - INFO - Cleanup completed
+2026-03-16 13:55:10,554 - ERROR - umfrage2 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:10,555 - INFO - Restarting umfrage2 in 5s (attempt 4/10)
+2026-03-16 13:55:10,554 - INFO - Cleanup completed
+2026-03-16 13:55:10,554 - INFO - Cleanup completed
+2026-03-16 13:55:10,554 - INFO - Cleanup completed
+2026-03-16 13:55:10,555 - ERROR - umfrage1 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:10,554 - INFO - Cleanup completed
+2026-03-16 13:55:10,555 - INFO - Restarting umfrage1 in 5s (attempt 4/10)
+2026-03-16 13:55:10,555 - ERROR - umfrage3 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:10,556 - INFO - Restarting umfrage3 in 5s (attempt 4/10)
+2026-03-16 13:55:15,555 - INFO - Starting umfrage2
+2026-03-16 13:55:15,556 - INFO - Starting umfrage3
+2026-03-16 13:55:15,555 - INFO - Starting umfrage2
+2026-03-16 13:55:15,556 - INFO - Starting umfrage1
+2026-03-16 13:55:15,555 - INFO - Starting umfrage2
+2026-03-16 13:55:15,556 - INFO - Starting umfrage3
+2026-03-16 13:55:15,556 - INFO - Starting umfrage3
+2026-03-16 13:55:15,556 - INFO - Starting umfrage1
+2026-03-16 13:55:15,556 - INFO - Starting umfrage1
+2026-03-16 13:55:15,557 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:15,557 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:15,556 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:15,556 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:15,558 - INFO - Cleanup completed
+2026-03-16 13:55:15,557 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:15,557 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:15,558 - INFO - Cleanup completed
+2026-03-16 13:55:15,560 - ERROR - umfrage3 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:15,560 - INFO - Restarting umfrage3 in 5s (attempt 5/10)
+2026-03-16 13:55:15,560 - INFO - Cleanup completed
+2026-03-16 13:55:15,560 - INFO - Cleanup completed
+2026-03-16 13:55:15,560 - ERROR - umfrage2 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:15,560 - INFO - Cleanup completed
+2026-03-16 13:55:15,560 - INFO - Restarting umfrage2 in 5s (attempt 5/10)
+2026-03-16 13:55:15,560 - INFO - Cleanup completed
+2026-03-16 13:55:15,561 - ERROR - umfrage1 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:15,561 - INFO - Restarting umfrage1 in 5s (attempt 5/10)
+2026-03-16 13:55:20,561 - INFO - Starting umfrage1
+2026-03-16 13:55:20,561 - INFO - Starting umfrage2
+2026-03-16 13:55:20,561 - INFO - Starting umfrage3
+2026-03-16 13:55:20,561 - INFO - Starting umfrage2
+2026-03-16 13:55:20,561 - INFO - Starting umfrage2
+2026-03-16 13:55:20,561 - INFO - Starting umfrage1
+2026-03-16 13:55:20,561 - INFO - Starting umfrage1
+2026-03-16 13:55:20,562 - INFO - Starting umfrage3
+2026-03-16 13:55:20,562 - INFO - Starting umfrage3
+2026-03-16 13:55:20,563 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:20,563 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:20,562 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:20,562 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:20,563 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:20,563 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:20,564 - INFO - Cleanup completed
+2026-03-16 13:55:20,564 - INFO - Cleanup completed
+2026-03-16 13:55:20,564 - ERROR - umfrage1 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:20,564 - INFO - Cleanup completed
+2026-03-16 13:55:20,565 - INFO - Restarting umfrage1 in 5s (attempt 6/10)
+2026-03-16 13:55:20,564 - INFO - Cleanup completed
+2026-03-16 13:55:20,565 - ERROR - umfrage2 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:20,565 - INFO - Restarting umfrage2 in 5s (attempt 6/10)
+2026-03-16 13:55:20,565 - INFO - Cleanup completed
+2026-03-16 13:55:20,565 - INFO - Cleanup completed
+2026-03-16 13:55:20,565 - ERROR - umfrage3 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:20,565 - INFO - Restarting umfrage3 in 5s (attempt 6/10)
+2026-03-16 13:55:25,565 - INFO - Starting umfrage1
+2026-03-16 13:55:25,565 - INFO - Starting umfrage1
+2026-03-16 13:55:25,565 - INFO - Starting umfrage1
+2026-03-16 13:55:25,565 - INFO - Starting umfrage3
+2026-03-16 13:55:25,565 - INFO - Starting umfrage2
+2026-03-16 13:55:25,565 - INFO - Starting umfrage3
+2026-03-16 13:55:25,565 - INFO - Starting umfrage3
+2026-03-16 13:55:25,565 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:25,565 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:25,565 - INFO - Starting umfrage2
+2026-03-16 13:55:25,565 - INFO - Starting umfrage2
+2026-03-16 13:55:25,566 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:25,566 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:25,566 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:25,566 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:25,567 - INFO - Cleanup completed
+2026-03-16 13:55:25,567 - INFO - Cleanup completed
+2026-03-16 13:55:25,567 - ERROR - umfrage1 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:25,568 - INFO - Restarting umfrage1 in 5s (attempt 7/10)
+2026-03-16 13:55:25,567 - INFO - Cleanup completed
+2026-03-16 13:55:25,568 - INFO - Cleanup completed
+2026-03-16 13:55:25,567 - INFO - Cleanup completed
+2026-03-16 13:55:25,568 - INFO - Cleanup completed
+2026-03-16 13:55:25,568 - ERROR - umfrage3 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:25,568 - ERROR - umfrage2 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:25,568 - INFO - Restarting umfrage3 in 5s (attempt 7/10)
+2026-03-16 13:55:25,568 - INFO - Restarting umfrage2 in 5s (attempt 7/10)
+2026-03-16 13:55:30,569 - INFO - Starting umfrage1
+2026-03-16 13:55:30,569 - INFO - Starting umfrage2
+2026-03-16 13:55:30,569 - INFO - Starting umfrage3
+2026-03-16 13:55:30,569 - INFO - Starting umfrage2
+2026-03-16 13:55:30,569 - INFO - Starting umfrage2
+2026-03-16 13:55:30,569 - INFO - Starting umfrage1
+2026-03-16 13:55:30,569 - INFO - Starting umfrage1
+2026-03-16 13:55:30,569 - INFO - Starting umfrage3
+2026-03-16 13:55:30,569 - INFO - Starting umfrage3
+2026-03-16 13:55:30,570 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:30,570 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:30,570 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:30,570 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:30,570 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:30,570 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:30,571 - INFO - Cleanup completed
+2026-03-16 13:55:30,571 - INFO - Cleanup completed
+2026-03-16 13:55:30,571 - INFO - Cleanup completed
+2026-03-16 13:55:30,571 - INFO - Cleanup completed
+2026-03-16 13:55:30,572 - ERROR - umfrage2 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:30,572 - INFO - Cleanup completed
+2026-03-16 13:55:30,572 - ERROR - umfrage1 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:30,572 - INFO - Restarting umfrage2 in 5s (attempt 8/10)
+2026-03-16 13:55:30,572 - INFO - Cleanup completed
+2026-03-16 13:55:30,572 - INFO - Restarting umfrage1 in 5s (attempt 8/10)
+2026-03-16 13:55:30,572 - ERROR - umfrage3 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:30,572 - INFO - Restarting umfrage3 in 5s (attempt 8/10)
+2026-03-16 13:55:35,573 - INFO - Starting umfrage2
+2026-03-16 13:55:35,573 - INFO - Starting umfrage2
+2026-03-16 13:55:35,573 - INFO - Starting umfrage2
+2026-03-16 13:55:35,573 - INFO - Starting umfrage1
+2026-03-16 13:55:35,573 - INFO - Starting umfrage3
+2026-03-16 13:55:35,573 - INFO - Starting umfrage1
+2026-03-16 13:55:35,573 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:35,573 - INFO - Starting umfrage1
+2026-03-16 13:55:35,573 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:35,573 - INFO - Starting umfrage3
+2026-03-16 13:55:35,574 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:35,573 - INFO - Starting umfrage3
+2026-03-16 13:55:35,574 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:35,574 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:35,574 - ERROR - PhidgetException 27: Duplicate - Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:35,574 - INFO - Cleanup completed
+2026-03-16 13:55:35,575 - INFO - Cleanup completed
+2026-03-16 13:55:35,574 - INFO - Cleanup completed
+2026-03-16 13:55:35,575 - INFO - Cleanup completed
+2026-03-16 13:55:35,576 - ERROR - umfrage2 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:35,576 - ERROR - umfrage1 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:35,576 - INFO - Cleanup completed
+2026-03-16 13:55:35,576 - INFO - Restarting umfrage2 in 5s (attempt 9/10)
+2026-03-16 13:55:35,576 - INFO - Restarting umfrage1 in 5s (attempt 9/10)
+2026-03-16 13:55:35,576 - INFO - Cleanup completed
+2026-03-16 13:55:35,576 - ERROR - umfrage3 crashed: PhidgetException 0x1b (Duplicate)
+Duplicated request. Can happen with some Net API calls, such as trying to add the same server twice.
+2026-03-16 13:55:35,576 - INFO - Restarting umfrage3 in 5s (attempt 9/10)
+2026-03-16 13:55:39,300 - INFO - Shutdown signal received
+2026-03-16 13:59:26,137 - INFO - Starting umfrage1
+2026-03-16 13:59:26,137 - INFO - Starting umfrage2
+2026-03-16 13:59:26,138 - INFO - Starting umfrage3
+2026-03-16 13:59:26,137 - INFO - Starting umfrage1
+2026-03-16 13:59:26,138 - INFO - All workers started
+2026-03-16 13:59:26,138 - INFO - Starting umfrage2
+2026-03-16 13:59:26,137 - INFO - Starting umfrage1
+2026-03-16 13:59:26,138 - INFO - Starting umfrage2
+2026-03-16 13:59:26,138 - INFO - Starting umfrage3
+2026-03-16 13:59:26,138 - INFO - Starting umfrage3
+2026-03-16 13:59:31,160 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:31,160 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:31,160 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:31,160 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:31,160 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:31,160 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:31,164 - INFO - Cleanup completed
+2026-03-16 13:59:31,164 - INFO - Cleanup completed
+2026-03-16 13:59:31,165 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:31,164 - INFO - Cleanup completed
+2026-03-16 13:59:31,165 - INFO - Restarting umfrage1 in 5s (attempt 1/10)
+2026-03-16 13:59:31,164 - INFO - Cleanup completed
+2026-03-16 13:59:31,164 - INFO - Cleanup completed
+2026-03-16 13:59:31,164 - INFO - Cleanup completed
+2026-03-16 13:59:31,165 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:31,165 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:31,165 - INFO - Restarting umfrage2 in 5s (attempt 1/10)
+2026-03-16 13:59:31,166 - INFO - Restarting umfrage3 in 5s (attempt 1/10)
+2026-03-16 13:59:36,166 - INFO - Starting umfrage1
+2026-03-16 13:59:36,167 - INFO - Starting umfrage2
+2026-03-16 13:59:36,167 - INFO - Starting umfrage3
+2026-03-16 13:59:36,166 - INFO - Starting umfrage1
+2026-03-16 13:59:36,166 - INFO - Starting umfrage1
+2026-03-16 13:59:36,167 - INFO - Starting umfrage2
+2026-03-16 13:59:36,167 - INFO - Starting umfrage3
+2026-03-16 13:59:36,167 - INFO - Starting umfrage2
+2026-03-16 13:59:36,167 - INFO - Starting umfrage3
+2026-03-16 13:59:41,182 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:41,182 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:41,182 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:41,182 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:41,182 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:41,182 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:41,184 - INFO - Cleanup completed
+2026-03-16 13:59:41,184 - INFO - Cleanup completed
+2026-03-16 13:59:41,185 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:41,185 - INFO - Restarting umfrage2 in 5s (attempt 2/10)
+2026-03-16 13:59:41,184 - INFO - Cleanup completed
+2026-03-16 13:59:41,184 - INFO - Cleanup completed
+2026-03-16 13:59:41,185 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:41,185 - INFO - Restarting umfrage3 in 5s (attempt 2/10)
+2026-03-16 13:59:41,185 - INFO - Cleanup completed
+2026-03-16 13:59:41,185 - INFO - Cleanup completed
+2026-03-16 13:59:41,185 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:41,185 - INFO - Restarting umfrage1 in 5s (attempt 2/10)
+2026-03-16 13:59:46,186 - INFO - Starting umfrage2
+2026-03-16 13:59:46,186 - INFO - Starting umfrage3
+2026-03-16 13:59:46,186 - INFO - Starting umfrage2
+2026-03-16 13:59:46,186 - INFO - Starting umfrage2
+2026-03-16 13:59:46,186 - INFO - Starting umfrage3
+2026-03-16 13:59:46,186 - INFO - Starting umfrage3
+2026-03-16 13:59:46,186 - INFO - Starting umfrage1
+2026-03-16 13:59:46,186 - INFO - Starting umfrage1
+2026-03-16 13:59:46,186 - INFO - Starting umfrage1
+2026-03-16 13:59:51,187 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:51,187 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:51,188 - INFO - Cleanup completed
+2026-03-16 13:59:51,188 - INFO - Cleanup completed
+2026-03-16 13:59:51,188 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:51,188 - INFO - Restarting umfrage2 in 5s (attempt 3/10)
+2026-03-16 13:59:51,203 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:51,203 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:51,203 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:51,203 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:51,204 - INFO - Cleanup completed
+2026-03-16 13:59:51,204 - INFO - Cleanup completed
+2026-03-16 13:59:51,205 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:51,205 - INFO - Restarting umfrage3 in 5s (attempt 3/10)
+2026-03-16 13:59:51,205 - INFO - Cleanup completed
+2026-03-16 13:59:51,205 - INFO - Cleanup completed
+2026-03-16 13:59:51,205 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 13:59:51,205 - INFO - Restarting umfrage1 in 5s (attempt 3/10)
+2026-03-16 13:59:56,189 - INFO - Starting umfrage2
+2026-03-16 13:59:56,189 - INFO - Starting umfrage2
+2026-03-16 13:59:56,189 - INFO - Starting umfrage2
+2026-03-16 13:59:56,206 - INFO - Starting umfrage3
+2026-03-16 13:59:56,206 - INFO - Starting umfrage1
+2026-03-16 13:59:56,206 - INFO - Starting umfrage1
+2026-03-16 13:59:56,206 - INFO - Starting umfrage3
+2026-03-16 13:59:56,206 - INFO - Starting umfrage1
+2026-03-16 13:59:56,206 - INFO - Starting umfrage3
+2026-03-16 14:00:01,204 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:00:01,204 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:00:01,205 - INFO - Cleanup completed
+2026-03-16 14:00:01,205 - INFO - Cleanup completed
+2026-03-16 14:00:01,205 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:00:01,205 - INFO - Restarting umfrage2 in 5s (attempt 4/10)
+2026-03-16 14:00:01,219 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:00:01,219 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:00:01,219 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:00:01,219 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:00:01,221 - INFO - Cleanup completed
+2026-03-16 14:00:01,221 - INFO - Cleanup completed
+2026-03-16 14:00:01,221 - INFO - Cleanup completed
+2026-03-16 14:00:01,222 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:00:01,222 - INFO - Restarting umfrage3 in 5s (attempt 4/10)
+2026-03-16 14:00:01,221 - INFO - Cleanup completed
+2026-03-16 14:00:01,222 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:00:01,222 - INFO - Restarting umfrage1 in 5s (attempt 4/10)
+2026-03-16 14:00:05,104 - INFO - Shutdown signal received
+2026-03-16 14:02:09,222 - INFO - Starting umfrage1
+2026-03-16 14:02:09,222 - INFO - Starting umfrage2
+2026-03-16 14:02:09,222 - INFO - Starting umfrage3
+2026-03-16 14:02:09,222 - INFO - Starting umfrage1
+2026-03-16 14:02:09,223 - INFO - Starting capacitive
+2026-03-16 14:02:09,223 - INFO - All workers started
+2026-03-16 14:02:09,223 - INFO - Starting umfrage2
+2026-03-16 14:02:09,223 - INFO - Starting umfrage3
+2026-03-16 14:02:09,222 - INFO - Starting umfrage1
+2026-03-16 14:02:09,223 - INFO - Starting umfrage2
+2026-03-16 14:02:09,223 - INFO - Starting umfrage3
+2026-03-16 14:02:09,223 - INFO - Starting capacitive
+2026-03-16 14:02:09,223 - INFO - Starting capacitive
+2026-03-16 14:02:14,238 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,238 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,239 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,239 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,238 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,239 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,239 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,238 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,244 - INFO - Cleanup completed
+2026-03-16 14:02:14,244 - INFO - Cleanup completed
+2026-03-16 14:02:14,244 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,244 - INFO - Restarting umfrage2 in 5s (attempt 1/10)
+2026-03-16 14:02:14,244 - INFO - Cleanup completed
+2026-03-16 14:02:14,244 - INFO - Cleanup completed
+2026-03-16 14:02:14,244 - INFO - Cleanup completed
+2026-03-16 14:02:14,244 - INFO - Cleanup completed
+2026-03-16 14:02:14,244 - INFO - Cleanup completed
+2026-03-16 14:02:14,244 - INFO - Cleanup completed
+2026-03-16 14:02:14,245 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,245 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,245 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:14,245 - INFO - Restarting umfrage1 in 5s (attempt 1/10)
+2026-03-16 14:02:14,245 - INFO - Restarting umfrage3 in 5s (attempt 1/10)
+2026-03-16 14:02:14,245 - INFO - Restarting capacitive in 5s (attempt 1/10)
+2026-03-16 14:02:19,245 - INFO - Starting umfrage2
+2026-03-16 14:02:19,245 - INFO - Starting umfrage2
+2026-03-16 14:02:19,245 - INFO - Starting umfrage2
+2026-03-16 14:02:19,246 - INFO - Starting umfrage1
+2026-03-16 14:02:19,246 - INFO - Starting capacitive
+2026-03-16 14:02:19,246 - INFO - Starting umfrage3
+2026-03-16 14:02:19,246 - INFO - Starting capacitive
+2026-03-16 14:02:19,246 - INFO - Starting umfrage1
+2026-03-16 14:02:19,246 - INFO - Starting capacitive
+2026-03-16 14:02:19,246 - INFO - Starting umfrage3
+2026-03-16 14:02:19,246 - INFO - Starting umfrage3
+2026-03-16 14:02:19,246 - INFO - Starting umfrage1
+2026-03-16 14:02:24,250 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,250 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,249 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,250 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,249 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,250 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,249 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,249 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,251 - INFO - Cleanup completed
+2026-03-16 14:02:24,251 - INFO - Cleanup completed
+2026-03-16 14:02:24,252 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,251 - INFO - Cleanup completed
+2026-03-16 14:02:24,251 - INFO - Cleanup completed
+2026-03-16 14:02:24,252 - INFO - Restarting umfrage3 in 5s (attempt 2/10)
+2026-03-16 14:02:24,252 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,253 - INFO - Restarting umfrage1 in 5s (attempt 2/10)
+2026-03-16 14:02:24,253 - INFO - Cleanup completed
+2026-03-16 14:02:24,252 - INFO - Cleanup completed
+2026-03-16 14:02:24,253 - INFO - Cleanup completed
+2026-03-16 14:02:24,252 - INFO - Cleanup completed
+2026-03-16 14:02:24,253 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,253 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:24,253 - INFO - Restarting capacitive in 5s (attempt 2/10)
+2026-03-16 14:02:24,253 - INFO - Restarting umfrage2 in 5s (attempt 2/10)
+2026-03-16 14:02:29,253 - INFO - Starting umfrage3
+2026-03-16 14:02:29,253 - INFO - Starting umfrage1
+2026-03-16 14:02:29,253 - INFO - Starting umfrage3
+2026-03-16 14:02:29,253 - INFO - Starting umfrage3
+2026-03-16 14:02:29,253 - INFO - Starting umfrage1
+2026-03-16 14:02:29,253 - INFO - Starting umfrage1
+2026-03-16 14:02:29,254 - INFO - Starting capacitive
+2026-03-16 14:02:29,254 - INFO - Starting umfrage2
+2026-03-16 14:02:29,255 - INFO - Starting capacitive
+2026-03-16 14:02:29,255 - INFO - Starting capacitive
+2026-03-16 14:02:29,255 - INFO - Starting umfrage2
+2026-03-16 14:02:29,255 - INFO - Starting umfrage2
+2026-03-16 14:02:34,267 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,267 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,267 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,267 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,267 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,267 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,267 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,270 - INFO - Cleanup completed
+2026-03-16 14:02:34,270 - INFO - Cleanup completed
+2026-03-16 14:02:34,270 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,270 - INFO - Cleanup completed
+2026-03-16 14:02:34,271 - INFO - Restarting umfrage2 in 5s (attempt 3/10)
+2026-03-16 14:02:34,270 - INFO - Cleanup completed
+2026-03-16 14:02:34,270 - INFO - Cleanup completed
+2026-03-16 14:02:34,270 - INFO - Cleanup completed
+2026-03-16 14:02:34,270 - INFO - Cleanup completed
+2026-03-16 14:02:34,271 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,270 - INFO - Cleanup completed
+2026-03-16 14:02:34,271 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,271 - INFO - Restarting capacitive in 5s (attempt 3/10)
+2026-03-16 14:02:34,271 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:34,271 - INFO - Restarting umfrage3 in 5s (attempt 3/10)
+2026-03-16 14:02:34,271 - INFO - Restarting umfrage1 in 5s (attempt 3/10)
+2026-03-16 14:02:39,271 - INFO - Starting umfrage2
+2026-03-16 14:02:39,272 - INFO - Starting umfrage3
+2026-03-16 14:02:39,271 - INFO - Starting umfrage2
+2026-03-16 14:02:39,271 - INFO - Starting umfrage2
+2026-03-16 14:02:39,272 - INFO - Starting umfrage1
+2026-03-16 14:02:39,272 - INFO - Starting umfrage3
+2026-03-16 14:02:39,273 - INFO - Starting capacitive
+2026-03-16 14:02:39,272 - INFO - Starting umfrage3
+2026-03-16 14:02:39,273 - INFO - Starting umfrage1
+2026-03-16 14:02:39,273 - INFO - Starting umfrage1
+2026-03-16 14:02:39,273 - INFO - Starting capacitive
+2026-03-16 14:02:39,273 - INFO - Starting capacitive
+2026-03-16 14:02:44,282 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,282 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,282 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,282 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,282 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,282 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,282 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,282 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,283 - INFO - Cleanup completed
+2026-03-16 14:02:44,284 - INFO - Cleanup completed
+2026-03-16 14:02:44,283 - INFO - Cleanup completed
+2026-03-16 14:02:44,284 - INFO - Cleanup completed
+2026-03-16 14:02:44,284 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,284 - INFO - Cleanup completed
+2026-03-16 14:02:44,284 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,284 - INFO - Cleanup completed
+2026-03-16 14:02:44,285 - INFO - Restarting umfrage3 in 5s (attempt 4/10)
+2026-03-16 14:02:44,284 - INFO - Cleanup completed
+2026-03-16 14:02:44,284 - INFO - Cleanup completed
+2026-03-16 14:02:44,285 - INFO - Restarting capacitive in 5s (attempt 4/10)
+2026-03-16 14:02:44,285 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,285 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:02:44,285 - INFO - Restarting umfrage2 in 5s (attempt 4/10)
+2026-03-16 14:02:44,285 - INFO - Restarting umfrage1 in 5s (attempt 4/10)
+2026-03-16 14:02:47,015 - INFO - Shutdown signal received
+2026-03-16 14:06:14,662 - INFO - Starting umfrage1
+2026-03-16 14:06:14,662 - INFO - Starting umfrage2
+2026-03-16 14:06:14,663 - INFO - Starting umfrage3
+2026-03-16 14:06:14,662 - INFO - Starting umfrage2
+2026-03-16 14:06:14,662 - INFO - Starting umfrage1
+2026-03-16 14:06:14,663 - INFO - Starting Umfrage 3
+2026-03-16 14:06:14,662 - INFO - Starting umfrage2
+2026-03-16 14:06:14,664 - INFO - Starting capacitive
+2026-03-16 14:06:14,663 - INFO - Starting Umfrage 3
+2026-03-16 14:06:14,662 - INFO - Starting umfrage1
+2026-03-16 14:06:14,664 - INFO - All workers started
+2026-03-16 14:06:14,664 - INFO - Starting capacitive
+2026-03-16 14:06:14,664 - INFO - Starting capacitive
+2026-03-16 14:06:19,776 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,776 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,776 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,776 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,776 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,776 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,777 - INFO - Cleanup completed
+2026-03-16 14:06:19,777 - INFO - Cleanup completed
+2026-03-16 14:06:19,777 - INFO - Cleanup completed
+2026-03-16 14:06:19,778 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,777 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,778 - INFO - Cleanup completed
+2026-03-16 14:06:19,777 - INFO - Cleanup completed
+2026-03-16 14:06:19,777 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,778 - INFO - Restarting umfrage3 in 5s (attempt 1/10)
+2026-03-16 14:06:19,778 - INFO - Cleanup completed
+2026-03-16 14:06:19,778 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,778 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,778 - INFO - Cleanup completed
+2026-03-16 14:06:19,778 - INFO - Restarting umfrage2 in 5s (attempt 1/10)
+2026-03-16 14:06:19,778 - INFO - Restarting capacitive in 5s (attempt 1/10)
+2026-03-16 14:06:19,778 - INFO - Cleanup completed
+2026-03-16 14:06:19,778 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:19,778 - INFO - Restarting umfrage1 in 5s (attempt 1/10)
+2026-03-16 14:06:24,779 - INFO - Starting capacitive
+2026-03-16 14:06:24,779 - INFO - Starting umfrage2
+2026-03-16 14:06:24,780 - INFO - Starting umfrage1
+2026-03-16 14:06:24,780 - INFO - Starting umfrage3
+2026-03-16 14:06:24,779 - INFO - Starting capacitive
+2026-03-16 14:06:24,780 - INFO - Starting umfrage2
+2026-03-16 14:06:24,780 - INFO - Starting umfrage2
+2026-03-16 14:06:24,779 - INFO - Starting capacitive
+2026-03-16 14:06:24,780 - INFO - Starting umfrage1
+2026-03-16 14:06:24,780 - INFO - Starting Umfrage 3
+2026-03-16 14:06:24,780 - INFO - Starting Umfrage 3
+2026-03-16 14:06:24,780 - INFO - Starting umfrage1
+2026-03-16 14:06:29,784 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,784 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,784 - INFO - Cleanup completed
+2026-03-16 14:06:29,784 - INFO - Cleanup completed
+2026-03-16 14:06:29,784 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,785 - INFO - Restarting umfrage2 in 5s (attempt 2/10)
+2026-03-16 14:06:29,799 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,799 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,799 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,799 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,799 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,799 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,800 - INFO - Cleanup completed
+2026-03-16 14:06:29,800 - INFO - Cleanup completed
+2026-03-16 14:06:29,801 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,801 - INFO - Restarting umfrage1 in 5s (attempt 2/10)
+2026-03-16 14:06:29,800 - INFO - Cleanup completed
+2026-03-16 14:06:29,800 - INFO - Cleanup completed
+2026-03-16 14:06:29,801 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,801 - INFO - Cleanup completed
+2026-03-16 14:06:29,801 - INFO - Restarting umfrage3 in 5s (attempt 2/10)
+2026-03-16 14:06:29,801 - INFO - Cleanup completed
+2026-03-16 14:06:29,801 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:29,801 - INFO - Restarting capacitive in 5s (attempt 2/10)
+2026-03-16 14:06:34,785 - INFO - Starting umfrage2
+2026-03-16 14:06:34,785 - INFO - Starting umfrage2
+2026-03-16 14:06:34,785 - INFO - Starting umfrage2
+2026-03-16 14:06:34,802 - INFO - Starting umfrage1
+2026-03-16 14:06:34,803 - INFO - Starting umfrage3
+2026-03-16 14:06:34,802 - INFO - Starting umfrage1
+2026-03-16 14:06:34,802 - INFO - Starting umfrage1
+2026-03-16 14:06:34,803 - INFO - Starting capacitive
+2026-03-16 14:06:34,803 - INFO - Starting Umfrage 3
+2026-03-16 14:06:34,803 - INFO - Starting Umfrage 3
+2026-03-16 14:06:34,803 - INFO - Starting capacitive
+2026-03-16 14:06:34,803 - INFO - Starting capacitive
+2026-03-16 14:06:39,794 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,794 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,795 - INFO - Cleanup completed
+2026-03-16 14:06:39,795 - INFO - Cleanup completed
+2026-03-16 14:06:39,795 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,795 - INFO - Restarting umfrage2 in 5s (attempt 3/10)
+2026-03-16 14:06:39,809 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,810 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,810 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,809 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,809 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,809 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,811 - INFO - Cleanup completed
+2026-03-16 14:06:39,811 - INFO - Cleanup completed
+2026-03-16 14:06:39,812 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,812 - INFO - Restarting umfrage1 in 5s (attempt 3/10)
+2026-03-16 14:06:39,811 - INFO - Cleanup completed
+2026-03-16 14:06:39,812 - INFO - Cleanup completed
+2026-03-16 14:06:39,811 - INFO - Cleanup completed
+2026-03-16 14:06:39,812 - INFO - Cleanup completed
+2026-03-16 14:06:39,812 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,812 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:39,813 - INFO - Restarting capacitive in 5s (attempt 3/10)
+2026-03-16 14:06:39,813 - INFO - Restarting umfrage3 in 5s (attempt 3/10)
+2026-03-16 14:06:44,796 - INFO - Starting umfrage2
+2026-03-16 14:06:44,796 - INFO - Starting umfrage2
+2026-03-16 14:06:44,796 - INFO - Starting umfrage2
+2026-03-16 14:06:44,813 - INFO - Starting umfrage1
+2026-03-16 14:06:44,813 - INFO - Starting umfrage3
+2026-03-16 14:06:44,813 - INFO - Starting umfrage1
+2026-03-16 14:06:44,813 - INFO - Starting capacitive
+2026-03-16 14:06:44,813 - INFO - Starting umfrage1
+2026-03-16 14:06:44,813 - INFO - Starting Umfrage 3
+2026-03-16 14:06:44,813 - INFO - Starting capacitive
+2026-03-16 14:06:44,813 - INFO - Starting Umfrage 3
+2026-03-16 14:06:44,813 - INFO - Starting capacitive
+2026-03-16 14:06:49,803 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,803 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,803 - INFO - Cleanup completed
+2026-03-16 14:06:49,803 - INFO - Cleanup completed
+2026-03-16 14:06:49,803 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,803 - INFO - Restarting umfrage2 in 5s (attempt 4/10)
+2026-03-16 14:06:49,818 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,818 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,818 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,818 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,818 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,818 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,819 - INFO - Cleanup completed
+2026-03-16 14:06:49,819 - INFO - Cleanup completed
+2026-03-16 14:06:49,820 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,821 - INFO - Restarting umfrage3 in 5s (attempt 4/10)
+2026-03-16 14:06:49,820 - INFO - Cleanup completed
+2026-03-16 14:06:49,820 - INFO - Cleanup completed
+2026-03-16 14:06:49,821 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,820 - INFO - Cleanup completed
+2026-03-16 14:06:49,821 - INFO - Restarting umfrage1 in 5s (attempt 4/10)
+2026-03-16 14:06:49,820 - INFO - Cleanup completed
+2026-03-16 14:06:49,821 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:49,821 - INFO - Restarting capacitive in 5s (attempt 4/10)
+2026-03-16 14:06:54,805 - INFO - Starting umfrage2
+2026-03-16 14:06:54,805 - INFO - Starting umfrage2
+2026-03-16 14:06:54,805 - INFO - Starting umfrage2
+2026-03-16 14:06:54,821 - INFO - Starting umfrage1
+2026-03-16 14:06:54,821 - INFO - Starting umfrage3
+2026-03-16 14:06:54,821 - INFO - Starting umfrage1
+2026-03-16 14:06:54,821 - INFO - Starting umfrage1
+2026-03-16 14:06:54,822 - INFO - Starting capacitive
+2026-03-16 14:06:54,822 - INFO - Starting Umfrage 3
+2026-03-16 14:06:54,822 - INFO - Starting Umfrage 3
+2026-03-16 14:06:54,822 - INFO - Starting capacitive
+2026-03-16 14:06:54,822 - INFO - Starting capacitive
+2026-03-16 14:06:59,817 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,817 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,818 - INFO - Cleanup completed
+2026-03-16 14:06:59,818 - INFO - Cleanup completed
+2026-03-16 14:06:59,818 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,818 - INFO - Restarting umfrage2 in 5s (attempt 5/10)
+2026-03-16 14:06:59,832 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,832 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,832 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,832 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,832 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,832 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,833 - INFO - Cleanup completed
+2026-03-16 14:06:59,833 - INFO - Cleanup completed
+2026-03-16 14:06:59,834 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,833 - INFO - Cleanup completed
+2026-03-16 14:06:59,834 - INFO - Restarting umfrage1 in 5s (attempt 5/10)
+2026-03-16 14:06:59,833 - INFO - Cleanup completed
+2026-03-16 14:06:59,833 - INFO - Cleanup completed
+2026-03-16 14:06:59,833 - INFO - Cleanup completed
+2026-03-16 14:06:59,834 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,834 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:06:59,834 - INFO - Restarting capacitive in 5s (attempt 5/10)
+2026-03-16 14:06:59,834 - INFO - Restarting umfrage3 in 5s (attempt 5/10)
+2026-03-16 14:07:04,819 - INFO - Starting umfrage2
+2026-03-16 14:07:04,819 - INFO - Starting umfrage2
+2026-03-16 14:07:04,819 - INFO - Starting umfrage2
+2026-03-16 14:07:04,835 - INFO - Starting umfrage1
+2026-03-16 14:07:04,835 - INFO - Starting umfrage1
+2026-03-16 14:07:04,835 - INFO - Starting umfrage1
+2026-03-16 14:07:04,835 - INFO - Starting capacitive
+2026-03-16 14:07:04,835 - INFO - Starting umfrage3
+2026-03-16 14:07:04,835 - INFO - Starting capacitive
+2026-03-16 14:07:04,835 - INFO - Starting Umfrage 3
+2026-03-16 14:07:04,835 - INFO - Starting capacitive
+2026-03-16 14:07:04,835 - INFO - Starting Umfrage 3
+2026-03-16 14:07:09,830 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,830 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,831 - INFO - Cleanup completed
+2026-03-16 14:07:09,831 - INFO - Cleanup completed
+2026-03-16 14:07:09,831 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,831 - INFO - Restarting umfrage2 in 5s (attempt 6/10)
+2026-03-16 14:07:09,845 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,845 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,845 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,845 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,845 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,845 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,846 - INFO - Cleanup completed
+2026-03-16 14:07:09,846 - INFO - Cleanup completed
+2026-03-16 14:07:09,847 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,847 - INFO - Restarting umfrage3 in 5s (attempt 6/10)
+2026-03-16 14:07:09,846 - INFO - Cleanup completed
+2026-03-16 14:07:09,847 - INFO - Cleanup completed
+2026-03-16 14:07:09,846 - INFO - Cleanup completed
+2026-03-16 14:07:09,847 - INFO - Cleanup completed
+2026-03-16 14:07:09,847 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,847 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:09,847 - INFO - Restarting capacitive in 5s (attempt 6/10)
+2026-03-16 14:07:09,847 - INFO - Restarting umfrage1 in 5s (attempt 6/10)
+2026-03-16 14:07:14,832 - INFO - Starting umfrage2
+2026-03-16 14:07:14,832 - INFO - Starting umfrage2
+2026-03-16 14:07:14,832 - INFO - Starting umfrage2
+2026-03-16 14:07:14,848 - INFO - Starting capacitive
+2026-03-16 14:07:14,848 - INFO - Starting umfrage1
+2026-03-16 14:07:14,848 - INFO - Starting umfrage3
+2026-03-16 14:07:14,848 - INFO - Starting capacitive
+2026-03-16 14:07:14,848 - INFO - Starting capacitive
+2026-03-16 14:07:14,848 - INFO - Starting Umfrage 3
+2026-03-16 14:07:14,848 - INFO - Starting Umfrage 3
+2026-03-16 14:07:14,848 - INFO - Starting umfrage1
+2026-03-16 14:07:14,848 - INFO - Starting umfrage1
+2026-03-16 14:07:19,846 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,846 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,847 - INFO - Cleanup completed
+2026-03-16 14:07:19,847 - INFO - Cleanup completed
+2026-03-16 14:07:19,847 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,847 - INFO - Restarting umfrage2 in 5s (attempt 7/10)
+2026-03-16 14:07:19,862 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,862 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,862 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,862 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,862 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,862 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,863 - INFO - Cleanup completed
+2026-03-16 14:07:19,863 - INFO - Cleanup completed
+2026-03-16 14:07:19,863 - INFO - Cleanup completed
+2026-03-16 14:07:19,864 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,863 - INFO - Cleanup completed
+2026-03-16 14:07:19,863 - INFO - Cleanup completed
+2026-03-16 14:07:19,864 - INFO - Restarting capacitive in 5s (attempt 7/10)
+2026-03-16 14:07:19,863 - INFO - Cleanup completed
+2026-03-16 14:07:19,864 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,864 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:19,864 - INFO - Restarting umfrage1 in 5s (attempt 7/10)
+2026-03-16 14:07:19,864 - INFO - Restarting umfrage3 in 5s (attempt 7/10)
+2026-03-16 14:07:24,848 - INFO - Starting umfrage2
+2026-03-16 14:07:24,848 - INFO - Starting umfrage2
+2026-03-16 14:07:24,848 - INFO - Starting umfrage2
+2026-03-16 14:07:24,865 - INFO - Starting umfrage3
+2026-03-16 14:07:24,865 - INFO - Starting umfrage1
+2026-03-16 14:07:24,865 - INFO - Starting capacitive
+2026-03-16 14:07:24,865 - INFO - Starting umfrage1
+2026-03-16 14:07:24,865 - INFO - Starting Umfrage 3
+2026-03-16 14:07:24,865 - INFO - Starting Umfrage 3
+2026-03-16 14:07:24,865 - INFO - Starting umfrage1
+2026-03-16 14:07:24,865 - INFO - Starting capacitive
+2026-03-16 14:07:24,865 - INFO - Starting capacitive
+2026-03-16 14:07:29,855 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,855 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,856 - INFO - Cleanup completed
+2026-03-16 14:07:29,856 - INFO - Cleanup completed
+2026-03-16 14:07:29,857 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,857 - INFO - Restarting umfrage2 in 5s (attempt 8/10)
+2026-03-16 14:07:29,871 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,871 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,871 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,871 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,871 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,871 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,872 - INFO - Cleanup completed
+2026-03-16 14:07:29,873 - INFO - Cleanup completed
+2026-03-16 14:07:29,872 - INFO - Cleanup completed
+2026-03-16 14:07:29,873 - INFO - Cleanup completed
+2026-03-16 14:07:29,873 - INFO - Cleanup completed
+2026-03-16 14:07:29,873 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,873 - INFO - Cleanup completed
+2026-03-16 14:07:29,873 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,873 - INFO - Restarting capacitive in 5s (attempt 8/10)
+2026-03-16 14:07:29,873 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:29,873 - INFO - Restarting umfrage1 in 5s (attempt 8/10)
+2026-03-16 14:07:29,874 - INFO - Restarting umfrage3 in 5s (attempt 8/10)
+2026-03-16 14:07:34,858 - INFO - Starting umfrage2
+2026-03-16 14:07:34,858 - INFO - Starting umfrage2
+2026-03-16 14:07:34,858 - INFO - Starting umfrage2
+2026-03-16 14:07:34,874 - INFO - Starting capacitive
+2026-03-16 14:07:34,874 - INFO - Starting capacitive
+2026-03-16 14:07:34,874 - INFO - Starting capacitive
+2026-03-16 14:07:34,874 - INFO - Starting umfrage1
+2026-03-16 14:07:34,874 - INFO - Starting umfrage1
+2026-03-16 14:07:34,874 - INFO - Starting umfrage3
+2026-03-16 14:07:34,874 - INFO - Starting umfrage1
+2026-03-16 14:07:34,874 - INFO - Starting Umfrage 3
+2026-03-16 14:07:34,874 - INFO - Starting Umfrage 3
+2026-03-16 14:07:39,870 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,870 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,871 - INFO - Cleanup completed
+2026-03-16 14:07:39,871 - INFO - Cleanup completed
+2026-03-16 14:07:39,872 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,872 - INFO - Restarting umfrage2 in 5s (attempt 9/10)
+2026-03-16 14:07:39,886 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,886 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,886 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,886 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,886 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,886 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,888 - INFO - Cleanup completed
+2026-03-16 14:07:39,887 - INFO - Cleanup completed
+2026-03-16 14:07:39,888 - INFO - Cleanup completed
+2026-03-16 14:07:39,887 - INFO - Cleanup completed
+2026-03-16 14:07:39,888 - INFO - Cleanup completed
+2026-03-16 14:07:39,888 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,888 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,888 - INFO - Cleanup completed
+2026-03-16 14:07:39,889 - INFO - Restarting umfrage3 in 5s (attempt 9/10)
+2026-03-16 14:07:39,889 - INFO - Restarting umfrage1 in 5s (attempt 9/10)
+2026-03-16 14:07:39,889 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:39,890 - INFO - Restarting capacitive in 5s (attempt 9/10)
+2026-03-16 14:07:44,872 - INFO - Starting umfrage2
+2026-03-16 14:07:44,872 - INFO - Starting umfrage2
+2026-03-16 14:07:44,872 - INFO - Starting umfrage2
+2026-03-16 14:07:44,890 - INFO - Starting umfrage3
+2026-03-16 14:07:44,890 - INFO - Starting Umfrage 3
+2026-03-16 14:07:44,890 - INFO - Starting Umfrage 3
+2026-03-16 14:07:44,890 - INFO - Starting capacitive
+2026-03-16 14:07:44,890 - INFO - Starting umfrage1
+2026-03-16 14:07:44,890 - INFO - Starting capacitive
+2026-03-16 14:07:44,890 - INFO - Starting capacitive
+2026-03-16 14:07:44,890 - INFO - Starting umfrage1
+2026-03-16 14:07:44,890 - INFO - Starting umfrage1
+2026-03-16 14:07:49,880 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,880 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,881 - INFO - Cleanup completed
+2026-03-16 14:07:49,881 - INFO - Cleanup completed
+2026-03-16 14:07:49,881 - ERROR - umfrage2 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,881 - ERROR - umfrage2 exceeded max restarts (10), stopping
+2026-03-16 14:07:49,895 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,895 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,895 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,895 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,895 - ERROR - PhidgetException 3: Timed Out - No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,896 - INFO - Cleanup completed
+2026-03-16 14:07:49,896 - INFO - Cleanup completed
+2026-03-16 14:07:49,896 - INFO - Cleanup completed
+2026-03-16 14:07:49,896 - INFO - Cleanup completed
+2026-03-16 14:07:49,897 - ERROR - umfrage1 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,896 - INFO - Cleanup completed
+2026-03-16 14:07:49,897 - ERROR - umfrage3 crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,897 - ERROR - umfrage1 exceeded max restarts (10), stopping
+2026-03-16 14:07:49,896 - INFO - Cleanup completed
+2026-03-16 14:07:49,897 - ERROR - umfrage3 exceeded max restarts (10), stopping
+2026-03-16 14:07:49,897 - ERROR - capacitive crashed: PhidgetException 0x03 (Timed Out)
+No Phidgets were detected at all. Make sure your device is attached.
+2026-03-16 14:07:49,897 - ERROR - capacitive exceeded max restarts (10), stopping
+2026-03-16 14:07:50,707 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:07:50,707 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:07:50,707 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:07:50,707 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:07:51,708 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:07:51,708 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:07:51,708 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:07:51,708 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:07:52,709 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:07:52,709 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:07:52,709 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:07:52,709 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:07:53,710 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:07:53,710 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:07:53,710 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:07:53,710 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:07:54,711 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:07:54,711 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:07:54,711 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:07:54,711 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:07:55,711 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:07:55,711 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:07:55,711 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:07:55,711 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:07:56,713 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:07:56,713 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:07:56,713 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:07:56,713 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:07:57,713 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:07:57,713 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:07:57,713 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:07:57,713 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:07:58,714 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:07:58,714 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:07:58,714 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:07:58,714 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:07:59,714 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:07:59,714 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:07:59,714 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:07:59,714 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:00,715 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:00,715 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:00,715 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:00,715 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:01,716 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:01,716 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:01,716 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:01,716 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:02,716 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:02,716 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:02,716 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:02,716 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:03,717 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:03,717 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:03,717 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:03,717 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:04,717 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:04,717 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:04,717 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:04,717 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:05,718 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:05,718 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:05,718 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:05,718 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:06,719 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:06,719 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:06,719 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:06,719 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:07,720 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:07,720 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:07,720 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:07,720 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:08,721 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:08,721 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:08,721 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:08,721 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:09,721 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:09,721 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:09,721 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:09,721 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:10,722 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:10,722 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:10,722 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:10,722 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:11,722 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:11,722 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:11,722 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:11,722 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:12,723 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:12,723 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:12,723 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:12,723 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:13,724 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:13,724 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:13,724 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:13,724 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:14,725 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:14,725 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:14,725 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:14,725 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:15,725 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:15,725 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:15,726 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:15,726 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:16,727 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:16,727 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:16,727 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:16,727 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:17,728 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:17,728 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:17,728 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:17,728 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:18,728 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:18,728 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:18,728 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:18,728 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:19,729 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:19,729 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:19,729 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:19,729 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:20,729 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:20,729 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:20,729 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:20,729 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:21,730 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:21,730 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:21,730 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:21,730 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:22,731 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:22,731 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:22,731 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:22,731 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:23,732 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:23,732 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:23,732 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:23,732 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:24,732 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:24,732 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:24,732 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:24,732 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:25,733 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:25,733 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:25,733 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:25,733 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:26,734 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:26,734 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:26,734 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:26,734 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:27,735 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:27,735 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:27,735 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:27,735 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:28,735 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:28,735 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:28,735 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:28,735 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:29,736 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:29,736 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:29,736 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:29,736 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:30,737 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:30,737 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:30,737 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:30,737 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:31,737 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:31,737 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:31,737 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:31,737 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:32,738 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:32,738 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:32,738 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:32,738 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:33,739 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:33,739 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:33,739 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:33,739 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:34,739 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:34,739 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:34,739 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:34,739 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:35,740 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:35,740 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:35,740 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:35,740 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:36,741 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:36,741 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:36,741 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:36,741 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:37,742 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:37,742 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:37,742 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:37,742 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:38,742 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:38,742 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:38,742 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:38,742 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:39,743 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:39,743 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:39,743 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:39,743 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:40,744 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:40,744 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:40,744 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:40,744 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:41,745 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:41,745 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:41,745 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:41,745 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:42,746 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:42,746 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:42,746 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:42,746 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:43,746 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:43,746 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:43,746 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:43,746 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:44,747 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:44,747 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:44,747 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:44,747 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:45,748 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:45,748 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:45,748 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:45,748 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:46,748 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:46,748 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:46,748 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:46,748 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:47,749 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:47,749 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:47,749 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:47,749 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:48,749 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:48,749 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:48,749 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:48,749 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:49,750 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:49,750 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:49,750 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:49,750 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:50,751 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:50,751 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:50,751 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:50,751 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:51,752 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:51,752 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:51,752 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:51,752 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:52,752 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:52,752 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:52,752 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:52,752 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:53,753 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:53,753 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:53,753 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:53,753 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:54,754 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:54,754 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:54,754 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:54,754 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:55,754 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:55,754 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:55,754 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:55,754 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:56,756 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:56,756 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:56,756 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:56,756 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:57,756 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:57,756 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:57,756 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:57,756 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:58,757 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:58,757 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:58,757 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:58,757 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:08:59,758 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:08:59,758 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:08:59,758 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:08:59,758 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:00,758 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:00,758 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:00,758 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:00,758 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:01,759 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:01,759 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:01,759 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:01,759 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:02,760 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:02,760 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:02,760 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:02,760 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:03,761 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:03,761 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:03,761 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:03,761 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:04,762 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:04,762 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:04,762 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:04,762 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:05,763 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:05,763 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:05,763 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:05,763 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:06,764 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:06,764 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:06,764 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:06,764 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:07,764 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:07,764 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:07,764 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:07,764 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:08,765 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:08,765 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:08,765 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:08,765 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:09,766 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:09,766 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:09,766 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:09,766 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:10,766 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:10,766 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:10,766 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:10,766 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:11,767 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:11,767 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:11,767 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:11,767 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:12,768 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:12,768 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:12,768 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:12,768 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:13,769 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:13,769 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:13,769 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:13,769 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:14,770 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:14,770 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:14,770 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:14,770 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:15,771 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:15,771 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:15,771 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:15,771 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:16,772 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:16,772 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:16,772 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:16,772 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:17,773 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:17,773 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:17,773 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:17,773 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:18,774 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:18,774 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:18,774 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:18,774 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:19,775 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:19,775 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:19,775 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:19,775 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:20,775 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:20,775 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:20,775 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:20,775 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:21,776 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:21,776 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:21,776 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:21,776 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:22,777 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:22,777 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:22,777 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:22,777 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:23,778 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:23,778 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:23,778 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:23,778 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:24,779 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:24,779 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:24,779 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:24,779 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:25,780 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:25,780 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:25,780 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:25,780 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:26,781 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:26,781 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:26,781 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:26,781 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:27,782 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:27,782 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:27,782 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:27,782 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:28,783 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:28,783 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:28,783 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:28,783 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:29,784 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:29,784 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:29,784 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:29,784 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:30,785 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:30,785 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:30,785 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:30,785 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:31,786 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:31,786 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:31,786 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:31,786 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:32,786 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:32,786 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:32,786 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:32,786 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:33,787 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:33,787 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:33,787 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:33,787 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:34,788 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:34,788 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:34,788 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:34,788 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:35,789 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:35,789 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:35,789 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:35,789 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:36,789 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:36,789 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:36,789 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:36,789 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:37,790 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:37,790 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:37,790 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:37,790 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:38,791 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:38,791 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:38,791 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:38,791 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:39,791 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:39,791 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:39,791 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:39,791 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:40,792 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:40,792 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:40,792 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:40,792 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:41,793 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:41,793 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:41,793 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:41,793 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:42,794 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:42,794 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:42,794 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:42,794 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:43,794 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:43,794 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:43,794 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:43,794 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:44,795 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:44,795 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:44,795 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:44,795 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:45,796 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:45,796 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:45,796 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:45,796 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:46,797 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:46,797 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:46,797 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:46,797 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:47,798 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:47,798 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:47,798 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:47,798 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:48,798 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:48,798 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:48,798 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:48,798 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:49,799 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:49,799 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:49,799 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:49,799 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:50,799 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:50,799 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:50,799 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:50,799 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:51,800 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:51,800 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:51,800 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:51,800 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:52,801 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:52,801 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:52,801 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:52,801 - WARNING - Thread capacitive died unexpectedly
+2026-03-16 14:09:53,801 - WARNING - Thread umfrage1 died unexpectedly
+2026-03-16 14:09:53,801 - WARNING - Thread umfrage2 died unexpectedly
+2026-03-16 14:09:53,801 - WARNING - Thread umfrage3 died unexpectedly
+2026-03-16 14:09:53,801 - WARNING - Thread capacitive died unexpectedly

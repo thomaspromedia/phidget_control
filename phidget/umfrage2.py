@@ -1,0 +1,213 @@
+from Phidget22.PhidgetException import *
+from Phidget22.Phidget import *
+from Phidget22.Devices.DigitalInput import *
+import traceback
+import time
+import socket
+import logging
+from Phidget22.Net import *
+
+# Target Brightsign device
+UDP_IP = "192.168.254.21"
+UDP_PORT = 5005
+DEVICE_SERIAL = 744563
+PHID_SERVE = "192.168.254.146"
+PHID_NAME = "station22"
+running = True
+DEBUG = True
+sock = None
+
+# Configure logging with rotation
+logger = logging.getLogger("umfrage2")
+logger.setLevel(logging.INFO)
+
+try:
+    from logging.handlers import RotatingFileHandler
+    handler = RotatingFileHandler('app.log', maxBytes=1024*1024, backupCount=5)
+    handler.setFormatter(logging.Formatter('%(asctime)s - %(levelname)s - %(message)s'))
+    logger.addHandler(handler)
+except Exception:
+    pass
+
+def debug_print(message: str):
+    if DEBUG:
+        print(message)
+        logger.info(message)
+
+def send_cmd(cmd):
+    global sock
+    try:
+        if sock:
+            sock.sendto(cmd.encode(), (UDP_IP, UDP_PORT))
+            debug_print("Message sent Umfr 2.2")
+    except Exception as e:
+        logger.error(f"Failed to send command: {e}")
+
+def onDigitalInput0_StateChange(self, state):
+    print("State [0]: " + str(state))
+    if state:
+        send_cmd("touch_trigger1")
+
+def onDigitalInput0_Attach(self):
+    print("Attach [0]!")
+    logger.info("Channel 0 attached")
+
+def onDigitalInput0_Detach(self):
+    print("Detach [0]!")
+    logger.warning("Channel 0 detached")
+
+def onDigitalInput1_StateChange(self, state):
+    print("State [1]: " + str(state))
+    if state:
+        send_cmd("touch_trigger2")
+
+def onDigitalInput1_Attach(self):
+    print("Attach [1]!")
+    logger.info("Channel 1 attached")
+
+def onDigitalInput1_Detach(self):
+    print("Detach [1]!")
+    logger.warning("Channel 1 detached")
+
+def onDigitalInput2_StateChange(self, state):
+    print("State [2]: " + str(state))
+    if state:
+        send_cmd("touch_trigger3")
+
+def onDigitalInput2_Attach(self):
+    print("Attach [2]!")
+    logger.info("Channel 2 attached")
+
+def onDigitalInput2_Detach(self):
+    print("Detach [2]!")
+    logger.warning("Channel 2 detached")
+
+def onDigitalInput3_StateChange(self, state):
+    print("State [3]: " + str(state))
+    if state:
+        send_cmd("touch_trigger4")
+
+def onDigitalInput3_Attach(self):
+    print("Attach [3]!")
+    logger.info("Channel 3 attached")
+
+def onDigitalInput3_Detach(self):
+    print("Detach [3]!")
+    logger.warning("Channel 3 detached")
+
+def onDigitalInput4_StateChange(self, state):
+    print("State [4]: " + str(state))
+    if state:
+        send_cmd("touch_trigger5")
+
+def onDigitalInput4_Attach(self):
+    print("Attach [4]!")
+    logger.info("Channel 4 attached")
+
+def onDigitalInput4_Detach(self):
+    print("Detach [4]!")
+    logger.warning("Channel 4 detached")
+
+def onDigitalInput5_StateChange(self, state):
+    print("State [5]: " + str(state))
+    if state:
+        send_cmd("touch_trigger6")
+
+def onDigitalInput5_Attach(self):
+    print("Attach [5]!")
+    logger.info("Channel 5 attached")
+
+def onDigitalInput5_Detach(self):
+    print("Detach [5]!")
+    logger.warning("Channel 5 detached")
+
+def onDigitalInput6_StateChange(self, state):
+    print("State [6]: " + str(state))
+    if state:
+        send_cmd("touch_trigger7")
+
+def onDigitalInput6_Attach(self):
+    print("Attach [6]!")
+    logger.info("Channel 6 attached")
+
+def onDigitalInput6_Detach(self):
+    print("Detach [6]!")
+    logger.warning("Channel 6 detached")
+
+def onDigitalInput7_StateChange(self, state):
+    print("State [7]: " + str(state))
+    if state:
+        send_cmd("touch_trigger8")
+
+def onDigitalInput7_Attach(self):
+    print("Attach [7]!")
+    logger.info("Channel 7 attached")
+
+def onDigitalInput7_Detach(self):
+    print("Detach [7]!")
+    logger.warning("Channel 7 detached")
+
+def main():
+    global sock
+    sock = None
+    digitalInputs = []
+    try:
+        print("Umfrage2")
+        logger.info("Starting umfrage2")
+        sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        sock.settimeout(1)
+        try:
+            Net.addServer(PHID_NAME, PHID_SERVE, 5661, "", 0)
+        except PhidgetException as ex:
+            if ex.code == 0x1b:  # Duplicate - server already registered
+                logger.debug(f"Server already registered: {PHID_NAME}")
+            else:
+                raise
+
+        digitalInput0 = DigitalInput()
+        digitalInput1 = DigitalInput()
+        digitalInput2 = DigitalInput()
+        digitalInput3 = DigitalInput()
+        digitalInput4 = DigitalInput()
+        digitalInput5 = DigitalInput()
+        digitalInput6 = DigitalInput()
+        digitalInput7 = DigitalInput()
+
+        digitalInputs = [digitalInput0, digitalInput1, digitalInput2, digitalInput3,
+                         digitalInput4, digitalInput5, digitalInput6, digitalInput7]
+
+        for i, di in enumerate(digitalInputs):
+            di.setDeviceSerialNumber(DEVICE_SERIAL)
+            di.setChannel(i)
+            di.setOnStateChangeHandler(globals()[f"onDigitalInput{i}_StateChange"])
+            di.setOnAttachHandler(globals()[f"onDigitalInput{i}_Attach"])
+            di.setOnDetachHandler(globals()[f"onDigitalInput{i}_Detach"])
+            di.openWaitForAttachment(5000)
+
+        logger.info("All channels opened, waiting for input")
+
+        while running:
+            time.sleep(0.1)
+
+        logger.info("Closing channels")
+
+    except PhidgetException as ex:
+        logger.error(f"PhidgetException {ex.code}: {ex.description} - {ex.details}")
+        traceback.print_exc()
+        raise
+    except Exception as ex:
+        logger.error(f"Unexpected error: {ex}")
+        traceback.print_exc()
+        raise
+    finally:
+        for di in digitalInputs:
+            try:
+                di.close()
+            except Exception:
+                pass
+        if sock:
+            try:
+                sock.close()
+            except Exception:
+                pass
+        logger.info("Cleanup completed")

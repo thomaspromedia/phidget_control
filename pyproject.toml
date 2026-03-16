@@ -1,0 +1,9 @@
+[project]
+name = "phidget"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "nuitka>=4.0.1",
+    "phidget22>=1.24.20260127",
+]

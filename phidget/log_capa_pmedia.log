@@ -1,0 +1,90 @@
+2026-02-24T09:08:49.659  <Info> phidget22 : 
+	******************************  Logging Enabled  ******************************
+	* Phidget22 - Version 1.24 - Built Jan 27 2026 11:04:38                       *
+	* Release 1.24.20260127 - Windows (x64)                                       *
+	*******************************************************************************
+2026-02-24T09:08:49.659  <Info> phidget22net[PhidgetNet_start()] : Starting Networking
+2026-02-24T09:08:49.661  <Info> phidget22net[ZeroconfStart()] : DNS_SD Daemon version is 333.10.0
+2026-02-24T09:08:49.662  <Info> phidget22netctl[runNetworkControlEntry()] : network control entry thread started - 'energiesystemwandeltouch': 0x00004714
+2026-02-24T09:08:50.673  <CRIT> phidget22 : 3, Timed Out
+2026-02-24T09:12:43.260  <Info> phidget22 : 
+	******************************  Logging Enabled  ******************************
+	* Phidget22 - Version 1.24 - Built Jan 27 2026 11:04:38                       *
+	* Release 1.24.20260127 - Windows (x64)                                       *
+	*******************************************************************************
+2026-02-24T09:12:43.261  <Info> phidget22net[PhidgetNet_start()] : Starting Networking
+2026-02-24T09:12:43.263  <Info> phidget22net[ZeroconfStart()] : DNS_SD Daemon version is 333.10.0
+2026-02-24T09:12:43.263  <Info> phidget22netctl[runNetworkControlEntry()] : network control entry thread started - 'energiesystemwandeltouch': 0x00009260
+2026-02-24T09:12:43.264  <Info> phidget22net[clientConnect()] : Starting client connection to '192.168.254.47:5661'
+2026-02-24T09:12:43.266  <Info> phidget22net[startClientConnection()] : netconnclient://192.168.254.47:5661: server handshake 'phid22device' 2.4
+2026-02-24T09:12:43.268  <Info> phidget22net[startClientConnection()] : netconnclient://192.168.254.47:5661: connected to server 'energiesystemwandeltouch'
+2026-02-24T09:12:43.268  <Info> phidget22netctl[runNetworkControlEntry()] : network control entry 'energiesystemwandeltouch' connected to 192.168.254.47:5661
+2026-02-24T09:12:43.271  <Info> phidget22[deviceAttach()] : (Attach) HUB5000 (6-Port Network VINT Hub Phidget) v205 S/N:801354 -> energiesystemwandeltouch
+2026-02-24T09:12:43.280  <Info> phidget22[deviceAttach()] : (Attach) DAQ1000 (8x Voltage Input Phidget) v114 -> HUB5000 Port:0 S/N:801354 -> energiesystemwandeltouch
+2026-02-24T09:12:43.280  <Info> phidget22[deviceAttach()] : (Attach) Dictionary (Dictionary) v100 S/N:2 Label:Phidget22 Control -> energiesystemwandeltouch
+2026-03-06T15:36:56.173  <Info> phidget22 : 
+	******************************  Logging Enabled  ******************************
+	* Phidget22 - Version 1.24 - Built Jan 27 2026 11:04:38                       *
+	* Release 1.24.20260127 - Windows (x64)                                       *
+	*******************************************************************************
+2026-03-06T15:36:56.182  <Info> phidget22net[PhidgetNet_start()] : Starting Networking
+2026-03-06T15:36:56.184  <Info> phidget22net[ZeroconfStart()] : DNS_SD Daemon version is 333.10.0
+2026-03-06T15:36:56.184  <Info> phidget22netctl[runNetworkControlEntry()] : network control entry thread started - 'energiesystemwandeltouch': 0x00007044
+2026-03-06T15:36:56.185  <Info> phidget22net[clientConnect()] : Starting client connection to '192.168.254.47:5661'
+2026-03-06T15:36:56.186  <Info> phidget22net[startClientConnection()] : netconnclient://192.168.254.47:5661: server handshake 'phid22device' 2.4
+2026-03-06T15:36:56.188  <Info> phidget22net[startClientConnection()] : netconnclient://192.168.254.47:5661: connected to server 'station43'
+2026-03-06T15:36:56.188  <Info> phidget22netctl[runNetworkControlEntry()] : network control entry 'energiesystemwandeltouch' connected to 192.168.254.47:5661
+2026-03-06T15:36:56.190  <Info> phidget22[deviceAttach()] : (Attach) HUB5000 (6-Port Network VINT Hub Phidget) v205 S/N:744817 -> station43
+2026-03-06T15:36:56.200  <Info> phidget22[deviceAttach()] : (Attach) DAQ1301 (16x Isolated Digital Input Phidget) v102 -> HUB5000 Port:0 S/N:744817 -> station43
+2026-03-06T15:36:56.200  <Info> phidget22[deviceAttach()] : (Attach) Dictionary (Dictionary) v100 S/N:2 Label:Phidget22 Control -> station43
+2026-03-06T15:36:57.189  <CRIT> phidget22 : 3, Timed Out
+2026-03-09T13:47:01.727  <Info> phidget22 : 
+	******************************  Logging Enabled  ******************************
+	* Phidget22 - Version 1.24 - Built Jan 27 2026 11:04:38                       *
+	* Release 1.24.20260127 - Windows (x64)                                       *
+	*******************************************************************************
+2026-03-09T13:47:01.728  <Info> phidget22net[PhidgetNet_start()] : Starting Networking
+2026-03-09T13:47:01.732  <Info> phidget22net[ZeroconfStart()] : DNS_SD Daemon version is 333.10.0
+2026-03-09T13:47:01.733  <Info> phidget22netctl[runNetworkControlEntry()] : network control entry thread started - 'energiesystemwandeltouch': 0x00003bec
+2026-03-09T13:47:01.734  <Warn> phidget22netctl[runNetworkControlEntry()] : failed to connect to server 'energiesystemwandeltouch' (192.168.254.47:5661): 0x1c - Unexpected Error
+2026-03-09T13:47:02.736  <CRIT> phidget22 : 3, Timed Out
+2026-03-09T13:55:10.463  <Info> phidget22 : 
+	******************************  Logging Enabled  ******************************
+	* Phidget22 - Version 1.24 - Built Jan 27 2026 11:04:38                       *
+	* Release 1.24.20260127 - Windows (x64)                                       *
+	*******************************************************************************
+2026-03-09T13:55:10.464  <Info> phidget22net[PhidgetNet_start()] : Starting Networking
+2026-03-09T13:55:10.468  <Info> phidget22net[ZeroconfStart()] : DNS_SD Daemon version is 333.10.0
+2026-03-09T13:55:10.468  <Info> phidget22netctl[runNetworkControlEntry()] : network control entry thread started - 'energiesystemwandeltouch': 0x00001dbc
+2026-03-09T13:55:10.470  <Warn> phidget22netctl[runNetworkControlEntry()] : failed to connect to server 'energiesystemwandeltouch' (192.168.254.47:5661): 0x1c - Unexpected Error
+2026-03-09T13:55:12.475  <Warn> phidget22netctl[runNetworkControlEntry()] : failed to connect to server 'energiesystemwandeltouch' (192.168.254.47:5661): 0x1c - Unexpected Error
+2026-03-09T13:55:15.473  <CRIT> phidget22 : 3, Timed Out
+2026-03-09T13:55:15.489  <Warn> phidget22netctl[runNetworkControlEntry()] : failed to connect to server 'energiesystemwandeltouch' (192.168.254.47:5661): 0x1c - Unexpected Error
+2026-03-09T14:00:57.134  <Info> phidget22 : 
+	******************************  Logging Enabled  ******************************
+	* Phidget22 - Version 1.24 - Built Jan 27 2026 11:04:38                       *
+	* Release 1.24.20260127 - Windows (x64)                                       *
+	*******************************************************************************
+2026-03-09T14:00:57.134  <Info> phidget22net[PhidgetNet_start()] : Starting Networking
+2026-03-09T14:00:57.141  <Info> phidget22net[ZeroconfStart()] : DNS_SD Daemon version is 333.10.0
+2026-03-09T14:00:57.142  <Info> phidget22netctl[runNetworkControlEntry()] : network control entry thread started - 'energiesystemwandeltouch': 0x00004aac
+2026-03-09T14:00:57.144  <Warn> phidget22netctl[runNetworkControlEntry()] : failed to connect to server 'energiesystemwandeltouch' (192.168.254.47:5661): 0x1c - Unexpected Error
+2026-03-09T14:00:59.153  <Warn> phidget22netctl[runNetworkControlEntry()] : failed to connect to server 'energiesystemwandeltouch' (192.168.254.47:5661): 0x1c - Unexpected Error
+2026-03-09T14:01:02.151  <CRIT> phidget22 : 3, Timed Out
+2026-03-09T14:01:02.167  <Warn> phidget22netctl[runNetworkControlEntry()] : failed to connect to server 'energiesystemwandeltouch' (192.168.254.47:5661): 0x1c - Unexpected Error
+2026-03-10T16:01:21.882  <Info> phidget22 : 
+	******************************  Logging Enabled  ******************************
+	* Phidget22 - Version 1.24 - Built Jan 27 2026 11:04:38                       *
+	* Release 1.24.20260127 - Windows (x64)                                       *
+	*******************************************************************************
+2026-03-10T16:01:21.883  <Info> phidget22net[PhidgetNet_start()] : Starting Networking
+2026-03-10T16:01:21.885  <Info> phidget22net[ZeroconfStart()] : DNS_SD Daemon version is 333.10.0
+2026-03-10T16:01:21.885  <Info> phidget22netctl[runNetworkControlEntry()] : network control entry thread started - 'energiesystemwandeltouch': 0x00006aa0
+2026-03-10T16:01:21.886  <Info> phidget22net[clientConnect()] : Starting client connection to '192.168.254.47:5661'
+2026-03-10T16:01:21.887  <Info> phidget22net[startClientConnection()] : netconnclient://192.168.254.47:5661: server handshake 'phid22device' 2.4
+2026-03-10T16:01:21.890  <Info> phidget22net[startClientConnection()] : netconnclient://192.168.254.47:5661: connected to server 'station43'
+2026-03-10T16:01:21.890  <Info> phidget22netctl[runNetworkControlEntry()] : network control entry 'energiesystemwandeltouch' connected to 192.168.254.47:5661
+2026-03-10T16:01:21.892  <Info> phidget22[deviceAttach()] : (Attach) HUB5000 (6-Port Network VINT Hub Phidget) v205 S/N:744817 -> station43
+2026-03-10T16:01:21.901  <Info> phidget22[deviceAttach()] : (Attach) DAQ1301 (16x Isolated Digital Input Phidget) v102 -> HUB5000 Port:0 S/N:744817 -> station43
+2026-03-10T16:01:21.902  <Info> phidget22[deviceAttach()] : (Attach) Dictionary (Dictionary) v100 S/N:2 Label:Phidget22 Control -> station43
+2026-03-10T16:01:26.900  <CRIT> phidget22 : 3, Timed Out
