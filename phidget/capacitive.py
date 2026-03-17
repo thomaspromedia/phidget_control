@@ -1,3 +1,5 @@
+# nuitka-project: --include-package=Phidget22
+
 from Phidget22.PhidgetException import *
 from Phidget22.Phidget import *
 from Phidget22.Devices.VoltageInput import VoltageInput
@@ -11,10 +13,10 @@ import logging
 
 # Target Brightsign device
 # Sponsorcapab
-UDP_IP = "192.168.254.47"
+UDP_IP = "192.168.254.40"
 UDP_PORT = 5005
 
-DEBUG = True
+DEBUG = False
 running = True
 sock = None
 
@@ -24,16 +26,21 @@ logger.setLevel(logging.INFO)
 
 try:
     from logging.handlers import RotatingFileHandler
-    handler = RotatingFileHandler('app.log', maxBytes=1024*1024, backupCount=5)
-    handler.setFormatter(logging.Formatter('%(asctime)s - %(levelname)s - %(message)s'))
+
+    handler = RotatingFileHandler(
+        "app_capacitive.log", maxBytes=1024 * 1024, backupCount=5
+    )
+    handler.setFormatter(logging.Formatter("%(asctime)s - %(levelname)s - %(message)s"))
     logger.addHandler(handler)
 except Exception:
     pass
+
 
 def debug_print(message: str):
     if DEBUG:
         print(message)
         logger.info(message)
+
 
 def send_cmd(cmd):
     """Send commands:Station 4.1 EnergieimWandel
@@ -210,7 +217,7 @@ def main():
         try:
             Net.addServer("energiesystemwandeltouch", "192.168.254.47", 5661, "", 0)
         except PhidgetException as ex:
-            if ex.code == 0x1b:  # Duplicate - server already registered
+            if ex.code == 0x1B:  # Duplicate - server already registered
                 logger.debug("Server already registered: energiesystemwandeltouch")
             else:
                 raise
@@ -224,8 +231,16 @@ def main():
         capacitive_input6 = VoltageInput()
         capacitive_input7 = VoltageInput()
 
-        capacitive_inputs = [capacitive_input0, capacitive_input1, capacitive_input2, capacitive_input3,
-                             capacitive_input4, capacitive_input5, capacitive_input6, capacitive_input7]
+        capacitive_inputs = [
+            capacitive_input0,
+            capacitive_input1,
+            capacitive_input2,
+            capacitive_input3,
+            capacitive_input4,
+            capacitive_input5,
+            capacitive_input6,
+            capacitive_input7,
+        ]
 
         capacitive_input0.setChannel(0)
         capacitive_input0.setOnVoltageChangeHandler(oncapacitive_input0_StateChange)
@@ -302,4 +317,3 @@ def main():
             except Exception:
                 pass
         logger.info("Cleanup completed")
-

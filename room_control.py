@@ -1,6 +1,9 @@
 # nuitka-project: --windows-console-mode=disable
-# nuitka-project: --onefile
-
+# nuitka-project: --mode=standalone
+# nuitka-project: --include-package=Phidget22
+# nuitka-project: --include-package=Phidget22
+# nuitka-project: --include-module=Phidget22.PhidgetSupport
+# nuitka-project: --include-windows-runtime-dlls=yes
 import threading
 import time
 import signal
@@ -14,9 +17,9 @@ from phidget import capacitive
 
 # Configure logging
 logging.basicConfig(
-    filename='app.log',
+    filename="app_room_control.log",
     level=logging.INFO,
-    format='%(asctime)s - %(levelname)s - %(message)s'
+    format="%(asctime)s - %(levelname)s - %(message)s",
 )
 
 logger = logging.getLogger(__name__)
@@ -27,14 +30,14 @@ restart_delay = 5  # Sekunden vor Neustart eines abgestürzten Threads
 
 class WorkerThread(threading.Thread):
     """Thread-Wrapper mit automatischem Neustart bei Crash"""
-    
+
     def __init__(self, name, target):
         super().__init__(daemon=True)
         self.name = name
         self.target_func = target
         self.restart_count = 0
         self.max_restarts = 10  # Maximale Neustart-Versuche pro Thread
-    
+
     def run(self):
         global running
         while running:
@@ -47,9 +50,13 @@ class WorkerThread(threading.Thread):
                 self.restart_count += 1
                 logger.error(f"{self.name} crashed: {e}")
                 if self.restart_count >= self.max_restarts:
-                    logger.error(f"{self.name} exceeded max restarts ({self.max_restarts}), stopping")
+                    logger.error(
+                        f"{self.name} exceeded max restarts ({self.max_restarts}), stopping"
+                    )
                     break
-                logger.info(f"Restarting {self.name} in {restart_delay}s (attempt {self.restart_count}/{self.max_restarts})")
+                logger.info(
+                    f"Restarting {self.name} in {restart_delay}s (attempt {self.restart_count}/{self.max_restarts})"
+                )
                 time.sleep(restart_delay)
 
 
