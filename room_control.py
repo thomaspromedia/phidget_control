@@ -36,7 +36,7 @@ class WorkerThread(threading.Thread):
         self.name = name
         self.target_func = target
         self.restart_count = 0
-        self.max_restarts = 10  # Maximale Neustart-Versuche pro Thread
+        self.max_restarts = 30  # Maximale Neustart-Versuche pro Thread
 
     def run(self):
         global running

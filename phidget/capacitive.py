@@ -81,21 +81,6 @@ def oncapacitive_input0_Detach(self):
     debug_print("Detach [0]!")
 
 
-def oncapacitive_input0_StateChange(self, state):
-    debug_print("State [0] changed: " + str(state))
-    if state > 5:
-        debug_print("Command sent")
-        send_cmd("touch_trigger1")
-
-
-def oncapacitive_input0_Attach(self):
-    debug_print("Attach [0]!")
-
-
-def oncapacitive_input0_Detach(self):
-    debug_print("Detach [0]!")
-
-
 def oncapacitive_input1_StateChange(self, state):
     debug_print("State [1] changed: " + str(state))
     if state > 5:

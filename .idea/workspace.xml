@@ -4,17 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="85a87a6d-30bb-4245-bc35-67bdc9061309" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/$null" beforeDir="false" />
+    <list default="true" id="85a87a6d-30bb-4245-bc35-67bdc9061309" name="Changes" comment="- Release 1.0">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app.log" beforeDir="false" afterPath="$PROJECT_DIR$/app.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/phidget/app.log" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/phidget/capacitive.py" beforeDir="false" afterPath="$PROJECT_DIR$/phidget/capacitive.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/phidget/umfrage1.py" beforeDir="false" afterPath="$PROJECT_DIR$/phidget/umfrage1.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/phidget/umfrage2.py" beforeDir="false" afterPath="$PROJECT_DIR$/phidget/umfrage2.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/phidget/umfrage3.py" beforeDir="false" afterPath="$PROJECT_DIR$/phidget/umfrage3.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/room_control.dist/room_control.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/room_control.exe" beforeDir="false" afterPath="$PROJECT_DIR$/room_control.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/room_control.py" beforeDir="false" afterPath="$PROJECT_DIR$/room_control.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -95,6 +90,19 @@
       <option name="presentableId" value="Default" />
       <updated>1770650000749</updated>
     </task>
+    <task id="LOCAL-00001" summary="- Release 1.0">
+      <option name="closed" value="true" />
+      <created>1773750859435</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1773750859436</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="- Release 1.0" />
+    <option name="LAST_COMMIT_MESSAGE" value="- Release 1.0" />
   </component>
 </project>

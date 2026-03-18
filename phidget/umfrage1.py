@@ -21,6 +21,9 @@ running = True
 DEBUG = True
 sock = None
 
+DEBOUNCE_MS = 2000
+first_impulse = {}
+
 # Configure logging with rotation to avoid file locking issues
 logger = logging.getLogger("umfrage1")
 logger.setLevel(logging.INFO)
@@ -71,7 +74,14 @@ def send_cmd(cmd):
 def onDigitalInput0_StateChange(self, state):
     print("State [0]: " + str(state))
     if state:
-        send_cmd("touch_trigger1")
+        now = time.time() * 1000
+        if 0 not in first_impulse:
+            first_impulse[0] = now
+        elif now - first_impulse[0] <= DEBOUNCE_MS:
+            del first_impulse[0]
+            send_cmd("touch_trigger1")
+        else:
+            first_impulse[0] = now
 
 
 def onDigitalInput0_Attach(self):
@@ -87,7 +97,14 @@ def onDigitalInput0_Detach(self):
 def onDigitalInput1_StateChange(self, state):
     print("State [1]: " + str(state))
     if state:
-        send_cmd("touch_trigger2")
+        now = time.time() * 1000
+        if 1 not in first_impulse:
+            first_impulse[1] = now
+        elif now - first_impulse[1] <= DEBOUNCE_MS:
+            del first_impulse[1]
+            send_cmd("touch_trigger2")
+        else:
+            first_impulse[1] = now
 
 
 def onDigitalInput1_Attach(self):
@@ -103,7 +120,14 @@ def onDigitalInput1_Detach(self):
 def onDigitalInput2_StateChange(self, state):
     print("State [2]: " + str(state))
     if state:
-        send_cmd("touch_trigger3")
+        now = time.time() * 1000
+        if 2 not in first_impulse:
+            first_impulse[2] = now
+        elif now - first_impulse[2] <= DEBOUNCE_MS:
+            del first_impulse[2]
+            send_cmd("touch_trigger3")
+        else:
+            first_impulse[2] = now
 
 
 def onDigitalInput2_Attach(self):
@@ -119,7 +143,14 @@ def onDigitalInput2_Detach(self):
 def onDigitalInput3_StateChange(self, state):
     print("State [3]: " + str(state))
     if state:
-        send_cmd("touch_trigger4")
+        now = time.time() * 1000
+        if 3 not in first_impulse:
+            first_impulse[3] = now
+        elif now - first_impulse[3] <= DEBOUNCE_MS:
+            del first_impulse[3]
+            send_cmd("touch_trigger4")
+        else:
+            first_impulse[3] = now
 
 
 def onDigitalInput3_Attach(self):
@@ -135,7 +166,14 @@ def onDigitalInput3_Detach(self):
 def onDigitalInput4_StateChange(self, state):
     print("State [4]: " + str(state))
     if state:
-        send_cmd("touch_trigger5")
+        now = time.time() * 1000
+        if 4 not in first_impulse:
+            first_impulse[4] = now
+        elif now - first_impulse[4] <= DEBOUNCE_MS:
+            del first_impulse[4]
+            send_cmd("touch_trigger5")
+        else:
+            first_impulse[4] = now
 
 
 def onDigitalInput4_Attach(self):
@@ -151,7 +189,14 @@ def onDigitalInput4_Detach(self):
 def onDigitalInput5_StateChange(self, state):
     print("State [5]: " + str(state))
     if state:
-        send_cmd("touch_trigger6")
+        now = time.time() * 1000
+        if 5 not in first_impulse:
+            first_impulse[5] = now
+        elif now - first_impulse[5] <= DEBOUNCE_MS:
+            del first_impulse[5]
+            send_cmd("touch_trigger6")
+        else:
+            first_impulse[5] = now
 
 
 def onDigitalInput5_Attach(self):
@@ -167,7 +212,14 @@ def onDigitalInput5_Detach(self):
 def onDigitalInput6_StateChange(self, state):
     print("State [6]: " + str(state))
     if state:
-        send_cmd("touch_trigger7")
+        now = time.time() * 1000
+        if 6 not in first_impulse:
+            first_impulse[6] = now
+        elif now - first_impulse[6] <= DEBOUNCE_MS:
+            del first_impulse[6]
+            send_cmd("touch_trigger7")
+        else:
+            first_impulse[6] = now
 
 
 def onDigitalInput6_Attach(self):
@@ -183,7 +235,14 @@ def onDigitalInput6_Detach(self):
 def onDigitalInput7_StateChange(self, state):
     print("State [7]: " + str(state))
     if state:
-        send_cmd("touch_trigger8")
+        now = time.time() * 1000
+        if 7 not in first_impulse:
+            first_impulse[7] = now
+        elif now - first_impulse[7] <= DEBOUNCE_MS:
+            del first_impulse[7]
+            send_cmd("touch_trigger8")
+        else:
+            first_impulse[7] = now
 
 
 def onDigitalInput7_Attach(self):
