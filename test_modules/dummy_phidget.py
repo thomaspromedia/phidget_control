@@ -4,7 +4,7 @@ import time
 import socket
 import time
 
-UDP_IP = "192.168.254.21"
+UDP_IP = "192.168.254.17"
 UDP_PORT = 5005
 
 ip_list = ["192.168.254.20", "192.168.254.21", "192.168.254.22", "192.168.254.23"]
@@ -25,8 +25,8 @@ def send_cmd_auto(cmd:str, IP:str):
     sock.sendto(cmd, (IP, UDP_PORT))
     print("Sent to : ", IP)
 
-for send in ip_list:
+"""for send in ip_list:
     send_cmd_auto("touch_trigger2", send)
-    print("sent cmd")
+    print("sent cmd")"""
 
-
+send_cmd()
